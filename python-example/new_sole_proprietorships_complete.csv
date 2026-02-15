@@ -1,0 +1,601 @@
+EnterpriseNumber,Denomination,Status,JuridicalSituation,StartDate,FullAddress,Street,Zipcode,Municipality,NaceCode,NaceDescription,EMAIL,TEL,WEB,AddressType
+0700.478.966,"Blokland, Natasja",AC,000,11-02-2026,"Kerkstraat 75, 2060 Antwerpen",Kerkstraat 75,2060,Antwerpen,86939,Andere activiteiten op het gebied van de geestelijke gezondheidszorg,,,,BAET
+0771.576.897,"Alliche, Samy",AC,000,11-02-2026,"Herbert Hooverlaan 38 b1, 1200 Sint-Lambrechts-Woluwe",Herbert Hooverlaan 38 b1,1200,Sint-Lambrechts-Woluwe,62100,Ontwerpen van computerprogramma’s,samy.alliche.22@gmail.com,+32493965178,,BAET
+0773.838.878,"Ciftci, Ferah",AC,000,11-02-2026,,,,,,,,,,
+0784.233.617,"Vanheusden, Isaura",AC,000,11-02-2026,"Merestraat 39, 3700 Tongeren-Borgloon",Merestraat 39,3700,Tongeren-Borgloon,96210,Kappers- en barbiersactiviteiten,,,,BAET
+0823.554.051,"Dille, Karen",AC,000,11-02-2026,"Duffelsesteenweg 123, 2860 Sint-Katelijne-Waver",Duffelsesteenweg 123,2860,Sint-Katelijne-Waver,86931,Activiteiten op het gebied van psychologie,,,,BAET
+0855.035.796,,AC,000,11-02-2026,"Rue du Pont 4 A, 1380 Lasne",Rue du Pont 4 A,1380,Lasne,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",yves.hofs@hotmail.be,,,BAET
+1032.639.630,"Van Bocxlaer, Thomas",AC,000,11-02-2026,"Pastorijstraat 14, 9160 Lokeren",Pastorijstraat 14,9160,Lokeren,47910,Bemiddelingsactiviteiten in verband met de niet-gespecialiseerde detailhandel,,,,BAET
+1032.831.155,"Clymans, Kato",AC,000,11-02-2026,"Tisseltstraat 87, 1880 Kapelle-op-den-Bos",Tisseltstraat 87,1880,Kapelle-op-den-Bos,69109,Overige rechtskundige dienstverlening,,,,BAET
+1034.012.278,"Vallner, Marika",AC,000,11-02-2026,"Merendreedorp 25 101, 9850 Deinze",Merendreedorp 25 101,9850,Deinze,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.081.861,"Kuipers, Karelle",AC,000,11-02-2026,"Espace Alphonse Putzeys 7, 4530 Villers-le-Bouillet",Espace Alphonse Putzeys 7,4530,Villers-le-Bouillet,47920,Bemiddelingsactiviteiten voor de gespecialiseerde detailhandel,diaboliquekarelle@hotmail.com,+32472455006,,BAET
+1034.144.021,"Scholtes, Dimitri",AC,000,11-02-2026,"Rue Ernest-Bodlet,Rulles 13, 6724 Habay","Rue Ernest-Bodlet,Rulles 13",6724,Habay,95316,Wassen en poetsen van motorvoertuigen,dsimpact-repair@gmail.com,+32494046756,,BAET
+1034.186.581,"Paquet, Pol",AC,000,11-02-2026,"Béole(F) 10, 5370 Havelange",Béole(F) 10,5370,Havelange,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,paquetpol@gmail.com,+32491105511,,BAET
+1034.187.076,"Jacques, Emelyne",AC,000,11-02-2026,"Rue de Melines, Soy 1 1, 6997 Erezée","Rue de Melines, Soy 1 1",6997,Erezée,3299004,Vervaardiging van kaarsen,,,,BAET
+1034.200.835,"Sellier, Mireille",AC,000,11-02-2026,"Rue Saint-Ghislain 140, 6040 Charleroi",Rue Saint-Ghislain 140,6040,Charleroi,86961,Niet-conventionele therapeutische diensten,,,,BAET
+1034.206.278,"Butera, Antonino",AC,000,11-02-2026,"Rue Irma Fiévez 93, 7021 Mons",Rue Irma Fiévez 93,7021,Mons,47529,"Detailhandel in overige bouwmaterialen, neg",,,,BAET
+1034.220.928,"Brzezinski, Lucas",AC,000,11-02-2026,"Rue Docteur Moret 146 2, 6030 Charleroi",Rue Docteur Moret 146 2,6030,Charleroi,43221,Sanitaire werkzaamheden,lucas-6200@hotmail.be,+32472063455,,BAET
+1034.230.826,"Schepens, Antoine",AC,000,11-02-2026,"Bemelstraat 163, 1150 Sint-Pieters-Woluwe",Bemelstraat 163,1150,Sint-Pieters-Woluwe,73300,Activiteiten van adviesbureaus op het gebied van public relations en communicatie,antschepens@gmail.com,+32484920232,,BAET
+0500.521.681,"Saccasyn, Sandra",AC,000,10-02-2026,"Pieter Busschaertstraat 8, 8570 Anzegem",Pieter Busschaertstraat 8,8570,Anzegem,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+0586.955.611,"Danneels, André",AC,000,10-02-2026,"Koning Ridderdijk 37 701, 8434 Middelkerke",Koning Ridderdijk 37 701,8434,Middelkerke,4769022,Detailhandel in gespecialiseerde winkels of in commerciële kunstgalerieën in kunstwerken jonger dan 50 jaar die voor 10 000 euro of meer te koop worden gesteld,,,,BAET
+0683.695.194,"Maes, Iris",AC,000,10-02-2026,"Bloemstraat 56, 1840 Londerzeel",Bloemstraat 56,1840,Londerzeel,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+0692.566.043,"Masuy, Fanny",AC,000,10-02-2026,"Les Trixhes 43, 4890 Thimister-Clermont",Les Trixhes 43,4890,Thimister-Clermont,9623002,"Diensten in verband met het lichamelijk welzijn, zoals verleend in inrichtingen voor thalassotherapie, kuuroorden, Turkse baden, sauna's, stoombaden, massagesalons, enz",,,,BAET
+0721.403.945,"Aerts, Vincent",AC,000,10-02-2026,"Armand Huysmanslaan 45 4, 1050 Elsene",Armand Huysmanslaan 45 4,1050,Elsene,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",aerts.vincent@gmail.com,+32495556003,,BAET
+0727.853.851,"Serneels, Annick",AC,000,10-02-2026,"Parwijsstraat 18, 2260 Westerlo",Parwijsstraat 18,2260,Westerlo,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+0742.880.933,"D'haese, Jonas",AC,000,10-02-2026,"Vleeshouwersstraat 81, 9112 Sint-Niklaas",Vleeshouwersstraat 81,9112,Sint-Niklaas,8130001,Snoeien van bomen en heggen,,,,BAET
+0773.196.601,"Thevissen, Bianca",AC,000,10-02-2026,"Henri Forirstraat 45, 3600 Genk",Henri Forirstraat 45,3600,Genk,56301,Cafés en bars,,,,BAET
+0820.408.083,"Ait Hamd, Abdellah",AC,000,10-02-2026,"Jean Morjaustraat 12 4, 1070 Anderlecht",Jean Morjaustraat 12 4,1070,Anderlecht,56400,Bemiddelingsactiviteiten in verband met eet- en drinkgelegenheden,,,,BAET
+0842.834.483,"Naç, Ridvan",AC,000,10-02-2026,"Rue de l'Echangeur(DX) 14, 5020 Namur",Rue de l'Echangeur(DX) 14,5020,Namur,41001,Algemene bouw van residentiële gebouwen,r.nac.pro@gmail.com,+32470021817,,BAET
+0880.372.394,"Brouck, Jean-Michel",AC,000,10-02-2026,"Vogelakkererf 9 ., 7700 Mouscron",Vogelakkererf 9 .,7700,Mouscron,43240,Overige bouwinstallatie,,,,BAET
+1006.621.161,"Ramadani, Selim",AC,000,10-02-2026,"Victor Swertsstraat 40, 3970 Leopoldsburg",Victor Swertsstraat 40,3970,Leopoldsburg,47820,Detailhandel in onderdelen en accessoires van motorvoertuigen,,,,BAET
+1008.460.005,"Dumitraș, Mădălin",AC,000,10-02-2026,"Fabriekstraat 5, 1500 Halle",Fabriekstraat 5,1500,Halle,43230,Installatie van isolatie,,,,BAET
+1029.339.749,"Jourdain, Rodrigue",AC,000,10-02-2026,"Rue des Escargots 81, 7080 Frameries",Rue des Escargots 81,7080,Frameries,95315,Bandenservicebedrijven,,,,BAET
+1030.264.417,"Van Britsom, Alexander",AC,000,10-02-2026,"Barbierstraat 2, 9150 Beveren-Kruibeke-Zwijndrecht",Barbierstraat 2,9150,Beveren-Kruibeke-Zwijndrecht,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+1033.775.520,"Joris, Milan",AC,000,10-02-2026,"Diestersteenweg 89, 3510 Hasselt",Diestersteenweg 89,3510,Hasselt,93110,Exploitatie van sportaccommodaties,,,,BAET
+1033.875.884,"Adam, Julien",AC,000,10-02-2026,"Rue des Avins(H) 1 1, 5370 Havelange",Rue des Avins(H) 1 1,5370,Havelange,47242,Detailhandel in chocolade en suikerwerk,julienadam45@gmail.com,+32471358002,,BAET
+1033.891.524,"Verwulgen, Brecht",AC,000,10-02-2026,"Churchilllaan 103, 2900 Schoten",Churchilllaan 103,2900,Schoten,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1034.101.756,"Rorive, Samantha",AC,000,10-02-2026,"Savelberg 7, 2490 Balen",Savelberg 7,2490,Balen,96999,Overige persoonlijke diensten,,,,BAET
+1034.103.934,"Rondeaux, Antoine",AC,000,10-02-2026,"Rue le Long de la Commune 176, 5350 Ohey",Rue le Long de la Commune 176,5350,Ohey,56120,Activiteiten van mobiele eetgelegenheden,rondeauxantoine4@gmail.com,+32417619726,,BAET
+1034.116.406,"Linger, Chamiro",AC,000,10-02-2026,"Noeveren 33, 2850 Boom",Noeveren 33,2850,Boom,47540,Detailhandel in elektrische huishoudapparaten,,,,BAET
+1034.120.166,"Catale, Lucas",AC,000,10-02-2026,"Rue du Moulin 13, 4910 Theux",Rue du Moulin 13,4910,Theux,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1034.157.679,"Palma, Louna",AC,000,10-02-2026,"Rue de Wanfercée-Baulet(WB) 112, 6224 Fleurus",Rue de Wanfercée-Baulet(WB) 112,6224,Fleurus,86940,Activiteiten van verpleegkundigen en verloskundigen,lounaplm11@outlook.be,+32499479122,,BAET
+1034.169.755,"De Vylder, Nathan",AC,000,10-02-2026,"Rue des Bruyères,Leuze 106, 5310 Eghezée","Rue des Bruyères,Leuze 106",5310,Eghezée,43212,Elektrotechnische installatiewerken van nijverheidsinrichtingen,nathan.de.vylder@outlook.be,+32485555131,,BAET
+1034.170.547,"Deschuyteneer, Hillel",AC,000,10-02-2026,"Meikeverslaan 53 3, 1170 Watermaal-Bosvoorde",Meikeverslaan 53 3,1170,Watermaal-Bosvoorde,74302,Activiteiten van tolken,hilleldesc@gmail.com,+32479953504,,BAET
+1034.179.257,"Raedemaeker, Johan",AC,000,10-02-2026,"Kalkenstraat 153, 9255 Buggenhout",Kalkenstraat 153,9255,Buggenhout,0161002,Opzetten van een teelt,,,,BAET
+1034.179.653,"Klingeleers, Jill",AC,000,10-02-2026,"Stationsstraat 111, 3650 Dilsen-Stokkem",Stationsstraat 111,3650,Dilsen-Stokkem,9622002,Huidverzorging en epileren,,,,BAET
+1034.184.207,"Tecqmenne, Charles",AC,000,10-02-2026,"Rue Vallée des Saules 43, 4624 Fléron",Rue Vallée des Saules 43,4624,Fléron,43332,Plaatsen van vloerbedekking en wandbekleding van hout,,,,BAET
+1034.184.306,"N'Diaye, Marina",AC,000,10-02-2026,"Rue du Long Mousseau(TEM) 6, 7520 Tournai",Rue du Long Mousseau(TEM) 6,7520,Tournai,74111,"Ontwerpen van textielpatronen, kleding, juwelen, meubels en decoratieartikelen",,,,BAET
+1034.185.690,"Bruggeman, Francois",AC,000,10-02-2026,"Rue Géo Libbrecht(MSA) 13, 7542 Tournai",Rue Géo Libbrecht(MSA) 13,7542,Tournai,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",,,,BAET
+1034.185.789,"da Silva Castro Gonçalves, Thiago",AC,000,10-02-2026,"Collegestraat 88 RC, 1050 Elsene",Collegestraat 88 RC,1050,Elsene,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.189.551,"Creupelandt, Tuur",AC,000,10-02-2026,"Vlaskapelstraat 28, 8560 Wevelgem",Vlaskapelstraat 28,8560,Wevelgem,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.191.036,"Algoët, Perrine",AC,000,10-02-2026,"Chemin du Tour Bras de Fer 71, 7060 Soignies",Chemin du Tour Bras de Fer 71,7060,Soignies,93299,"Overige recreatie- en ontspanningsactiviteiten, neg",,,,BAET
+1034.191.234,"Jamar, Maxence",AC,000,10-02-2026,"Avenue Fernand Jérôme(SART) 48, 4845 Jalhay",Avenue Fernand Jérôme(SART) 48,4845,Jalhay,55203,"Gites, vakantiewoningen en -appartementen",,,,BAET
+1034.193.016,"ROSTAS, ANDREEA-ROXANA",AC,000,10-02-2026,"Kroonveldstraat 18, 1020 Brussel",Kroonveldstraat 18,1020,Brussel,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.193.808,"Govers, Manuel",AC,000,10-02-2026,"Kounterstraat 71, 3620 Lanaken",Kounterstraat 71,3620,Lanaken,47920,Bemiddelingsactiviteiten voor de gespecialiseerde detailhandel,,,,BAET
+1034.196.677,"OLAH, Diana",AC,000,10-02-2026,"Kroonveldstraat 18, 1020 Brussel",Kroonveldstraat 18,1020,Brussel,96999,Overige persoonlijke diensten,,,,BAET
+1034.199.944,"Schneider, Sandra",AC,000,10-02-2026,"Brouwerstraat 25, 2070 Beveren-Kruibeke-Zwijndrecht",Brouwerstraat 25,2070,Beveren-Kruibeke-Zwijndrecht,9699903,"Diverse concessies of op de openbare weg of in gebouwen die voor het publiek toegankelijk zijn (schoenpoetsers, kruiers, vestiaires, toiletten, enz)",,,,BAET
+1034.203.112,"Mutcu, Alberto",AC,000,10-02-2026,"Herdersstraat 69 5, 8800 Roeselare",Herdersstraat 69 5,8800,Roeselare,47811,"Detailhandel in auto's en lichte bestelwagens (<= 3,5 ton)",,,,BAET
+1034.206.080,"Curt- Mustafa, Lorenzo",AC,000,10-02-2026,"Engelstraat(ICH) 170 B, 8480 Ichtegem",Engelstraat(ICH) 170 B,8480,Ichtegem,47811,"Detailhandel in auto's en lichte bestelwagens (<= 3,5 ton)",,,,BAET
+1034.208.456,"Peinen, Glenn",AC,000,10-02-2026,"Puttestraat 81, 3130 Begijnendijk",Puttestraat 81,3130,Begijnendijk,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",,,,BAET
+1034.211.723,"Roobaert, Stijn",AC,000,10-02-2026,"Nellekensstraat 21, 9402 Ninove",Nellekensstraat 21,9402,Ninove,95290,"Reparatie en onderhoud van consumentenartikelen, neg",stijn.roobaert9@outlook.com,,,BAET
+1034.211.822,"Bastin, Caroline",AC,000,10-02-2026,"Rue Hubble 25, 4031 Liège",Rue Hubble 25,4031,Liège,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.213.406,"Lahraoui, Ishak",AC,000,10-02-2026,"Kindergelukstraat 12 3, 1080 Sint-Jans-Molenbeek",Kindergelukstraat 12 3,1080,Sint-Jans-Molenbeek,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.216.176,"Ohanjanyan, Grigor",AC,000,10-02-2026,"Herentalsesteenweg 14, 2220 Heist-op-den-Berg",Herentalsesteenweg 14,2220,Heist-op-den-Berg,49410,Goederenvervoer over de weg,,,,BAET
+1034.220.532,"Lansiart, Aurore",AC,000,10-02-2026,"Rue de la Fournette(LN) 4, 7730 Estaimpuis",Rue de la Fournette(LN) 4,7730,Estaimpuis,96999,Overige persoonlijke diensten,allservices.estaimpuis@gmail.com,+33612850462,,BAET
+1034.221.522,"Mnatsakanyan, Rafik",AC,000,10-02-2026,"Handelsstraat 60 11, 1930 Zaventem",Handelsstraat 60 11,1930,Zaventem,47812,"Detailhandel in andere motorvoertuigen (> 3,5 ton)",,,,BAET
+1034.223.601,"Rezmives, Viktor",AC,000,10-02-2026,"Eigenaarsstraat 6, 2300 Turnhout",Eigenaarsstraat 6,2300,Turnhout,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.224.094,"Joiret, Adrien",AC,000,10-02-2026,"Jos. Kumpsstraat 14, 3090 Overijse",Jos. Kumpsstraat 14,3090,Overijse,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.225.381,"D'Hulst, Tom",AC,000,10-02-2026,"Bedevaartstraat 48, 8700 Tielt",Bedevaartstraat 48,8700,Tielt,90393,"Gespecialiseerde beeld-, verlichtings- en geluidstechnieken",,,,BAET
+1034.230.628,"Marth, Dennis",AC,000,10-02-2026,"Belven 107, 4701 Eupen",Belven 107,4701,Eupen,22260,Vervaardiging van andere producten van kunststof,dennis.marth@gmail.com,,,BAET
+1034.234.388,"Nemri, Walid",AC,000,10-02-2026,"Sint-Nikolaasstraat 12 8, 1120 Brussel",Sint-Nikolaasstraat 12 8,1120,Brussel,62100,Ontwerpen van computerprogramma’s,,,,BAET
+0508.546.353,"Bousraou, Azeddin",AC,000,09-02-2026,"Drink 16, 2140 Antwerpen",Drink 16,2140,Antwerpen,4614005,"Handelsbemiddeling in elektrische en elektronisch materiaal, inclusief installatiemateriaal voor industrieel gebruik",,,,BAET
+0539.747.491,"Godart, Laurent",AC,000,09-02-2026,"Place du Sud 39, 7390 Quaregnon",Place du Sud 39,7390,Quaregnon,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+0642.607.875,"Coppens, Kristoffel",AC,000,09-02-2026,,,,,,,,,,
+0660.914.547,"CHIRA, FABRICE",AC,000,09-02-2026,,,,,,,,,,
+0674.565.912,"Pannemans, Liselotte",AC,000,09-02-2026,"Weg naar Opoeteren 130, 3660 Oudsbergen",Weg naar Opoeteren 130,3660,Oudsbergen,86994,Activiteiten op het gebied van voetzorg en -problematiek,,,,BAET
+0707.583.326,"Mbashile Sangu, Genevieve",AC,000,09-02-2026,"Karreveldlaan 73 3, 1080 Sint-Jans-Molenbeek",Karreveldlaan 73 3,1080,Sint-Jans-Molenbeek,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+0719.196.305,"De Vleeschouwer, Wim",AC,000,09-02-2026,"Schietbaan 502, 9300 Aalst",Schietbaan 502,9300,Aalst,46214,Groothandel in andere akkerbouwproducten,,,,BAET
+0740.522.249,"Lazarov, Lalyo",AC,000,09-02-2026,,,,,,,,,,
+0744.585.163,"Scheirlinckx, Tim",AC,000,09-02-2026,"Merelstraat 2, 9000 Gent",Merelstraat 2,9000,Gent,86210,Activiteiten van huisartspraktijken,,,,BAET
+0744.855.872,"Van San, Maythe",AC,000,09-02-2026,"Turnhoutsebaan 92 7, 2400 Mol",Turnhoutsebaan 92 7,2400,Mol,7420101,"Maken van foto's voor bedrijven en particulieren: portretfotografie; mode-en reklamefotografie; fotografie tbv uitgeverijen, toeristische doeleinden, bemiddelaars in onroerende goederen, enz",vansanmaythe@gmail.com,0491955687,,BAET
+0751.479.487,"Leducq, Stacy",AC,000,09-02-2026,"Rue de La-Roche 26, 6600 Bastogne",Rue de La-Roche 26,6600,Bastogne,4778401,"Kleinhandel in souvenirs, ambachtelijke producten en religieuze artikelen",,,,BAET
+0759.501.387,"Arustamyan, Mikayel",AC,000,09-02-2026,"Stationsstraat(FEER) 241, 8480 Ichtegem",Stationsstraat(FEER) 241,8480,Ichtegem,53200,Overige posterijen en koeriers,,,,BAET
+0761.689.233,"Goossens, Benjemin",AC,000,09-02-2026,"Veldstraat 42, 9220 Hamme (Vl.)",Veldstraat 42,9220,Hamme (Vl.),81300,Landschapsverzorging,,,,BAET
+0766.472.719,"Rodi, Abdelkrim",AC,000,09-02-2026,"Chaussée du Roi Baudouin 64, 7030 Mons",Chaussée du Roi Baudouin 64,7030,Mons,7311008,"Verspreiden en thuisbezorgen van monsters en reclamemateriaal, inclusief streekkrantjes en dergelijke",,,,BAET
+0780.255.825,"Vanhalle, Luc",AC,000,09-02-2026,"Akrenbos 78 C, 1547 Bever",Akrenbos 78 C,1547,Bever,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+0837.664.284,"Vandendriessche, Tom",AC,000,09-02-2026,"Bollestraat 15 1, 8830 Hooglede",Bollestraat 15 1,8830,Hooglede,74140,Overige gespecialiseerde ontwerpactiviteiten,,,,BAET
+0887.353.624,"Krynski, Daniel",AC,000,09-02-2026,"Odon Warlandlaan 226, 1090 Jette",Odon Warlandlaan 226,1090,Jette,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+0895.135.497,"Van Belleghem, Surmela",AC,000,09-02-2026,"Dikkebusseweg 577, 8900 Ieper",Dikkebusseweg 577,8900,Ieper,86961,Niet-conventionele therapeutische diensten,vbsurmela@gmail.com,+32496207517,,BAET
+0898.352.236,"Lamon, Dylan",AC,000,09-02-2026,"Korsele 23, 9667 Horebeke",Korsele 23,9667,Horebeke,47552,Detailhandel in verlichtingsartikelen,,,,BAET
+1025.179.241,"Otjacques, Florian",AC,000,09-02-2026,"Rue des Pîrchamps,Mont-Gauthier 11, 5580 Rochefort","Rue des Pîrchamps,Mont-Gauthier 11",5580,Rochefort,95311,"Algemeen onderhoud en reparatie van auto's en lichte bestelwagens (<= 3,5 ton)",florianotjacques476@gmail.com,+32493292510,,BAET
+1033.126.907,"Deprez, Koen",AC,000,09-02-2026,"Cache Debacker(SPK) 4, 1541 Pajottegem",Cache Debacker(SPK) 4,1541,Pajottegem,71121,"Activiteiten van ingenieurs en aanverwante technische adviseurs, exclusief landmeters-experts",,,,BAET
+1033.704.452,"Vandaele, Emma",AC,000,09-02-2026,"Bekestraat 42, 3090 Overijse",Bekestraat 42,3090,Overijse,86931,Activiteiten op het gebied van psychologie,,,,BAET
+1033.811.548,"Trujillo Aristizabal, Ingrid",AC,000,09-02-2026,"Mosstraat 3, 3920 Lommel",Mosstraat 3,3920,Lommel,9699301,Wassen en toiletteren van huisdieren,,,,BAET
+1033.811.746,"Verbeek, Arne",AC,000,09-02-2026,"Kerkpoortstraat 3, 3990 Peer",Kerkpoortstraat 3,3990,Peer,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.844.509,"Oostens, Sven",AC,000,09-02-2026,"Denijs Dillestraat 44, 3200 Aarschot",Denijs Dillestraat 44,3200,Aarschot,81300,Landschapsverzorging,,,,BAET
+1033.863.216,"Moulard, Julien",AC,000,09-02-2026,"Bevrijdingslaan 84, 1640 Sint-Genesius-Rode",Bevrijdingslaan 84,1640,Sint-Genesius-Rode,66220,Activiteiten van verzekeringsagenten en -makelaars,,,,BAET
+1033.943.388,"Suray, Olivier",AC,000,09-02-2026,"Rue Duval 17, 6200 Châtelet",Rue Duval 17,6200,Châtelet,4614005,"Handelsbemiddeling in elektrische en elektronisch materiaal, inclusief installatiemateriaal voor industrieel gebruik",,,,BAET
+1033.952.791,"Wollansky, Stéphanie",AC,000,09-02-2026,"Mechelsesteenweg 79 13, 1970 Wezembeek-Oppem",Mechelsesteenweg 79 13,1970,Wezembeek-Oppem,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.954.870,"Vanbosterhaut, David",AC,000,09-02-2026,"Voie des Champs, Dion-V. 7, 1325 Chaumont-Gistoux","Voie des Champs, Dion-V. 7",1325,Chaumont-Gistoux,82300,Organisatie van congressen en beurzen,,,,BAET
+1033.955.068,"Dekoning, Nora",AC,000,09-02-2026,"Generaal Drubbelstraat 126, 2600 Antwerpen",Generaal Drubbelstraat 126,2600,Antwerpen,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",,,,BAET
+1033.960.117,"Sisman, Murat",AC,000,09-02-2026,"Bijlkestraat 3, 3600 Genk",Bijlkestraat 3,3600,Genk,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1033.981.990,"Van Hoecke, Yelina",AC,000,09-02-2026,"Rijmenamsebaan 72, 3190 Boortmeerbeek",Rijmenamsebaan 72,3190,Boortmeerbeek,9622003,Manicure en pedicure,,,,BAET
+1033.995.254,"Van Goethem, Phara",AC,000,09-02-2026,"Potaarde 191, 1850 Grimbergen",Potaarde 191,1850,Grimbergen,47789,Overige detailhandel in nieuwe artikelen neg,,,,BAET
+1034.024.948,"Reyns, Achilles",AC,000,09-02-2026,"Kleine Hazewindstraat 10, 8830 Hooglede",Kleine Hazewindstraat 10,8830,Hooglede,69101,Activiteiten van advocaten,,,,BAET
+1034.029.502,"Watté, Wesley",AC,000,09-02-2026,"Heetveldstraat(Zan) 2, 9506 Geraardsbergen",Heetveldstraat(Zan) 2,9506,Geraardsbergen,43221,Sanitaire werkzaamheden,dj_freaksken@hotmail.com,+32496620636,,BAET
+1034.036.925,"Peeters, Nils",AC,000,09-02-2026,"Lange Pastoorstraat 3, 2600 Antwerpen",Lange Pastoorstraat 3,2600,Antwerpen,59113,"Productie van video en film, muv bioscoop- en televisiefilms",,,,BAET
+1034.041.477,"Neves Oliveira, Gonçalo",AC,000,09-02-2026,"Bakkerstraat (GRE) 45A, 9200 Dendermonde",Bakkerstraat (GRE) 45A,9200,Dendermonde,95320,Reparatie en onderhoud van motorfietsen,,,,BAET
+1034.062.956,"Cubi, Ergys",AC,000,09-02-2026,"Druifstraat 33, 9000 Gent",Druifstraat 33,9000,Gent,4755902,Gespecialiseerde detailhandel in geschenken mbt de woninginrichting,,,,BAET
+1034.066.916,"Ince, Dawid",AC,000,09-02-2026,"Jozef Van Hovestraat 88 1, 1950 Kraainem",Jozef Van Hovestraat 88 1,1950,Kraainem,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.081.564,"Mouret de Lotz, Segolène",AC,000,09-02-2026,"Jennevalstraat 5, 1000 Brussel",Jennevalstraat 5,1000,Brussel,74130,Interieurontwerp,,,,BAET
+1034.112.347,"Dekleyn, David",AC,000,09-02-2026,"Rue des Larrons(AMA) 11, 4540 Amay",Rue des Larrons(AMA) 11,4540,Amay,81300,Landschapsverzorging,daviddekleyn35@gmail.com,+32470174528,,BAET
+1034.113.337,"Pieters, Daan",AC,000,09-02-2026,"Westbrandhoek 3, 8908 Ieper",Westbrandhoek 3,8908,Ieper,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1034.113.436,"Meers, Aurélie",AC,000,09-02-2026,"Rue aux Communes(CHE) 190, 4602 Visé",Rue aux Communes(CHE) 190,4602,Visé,47920,Bemiddelingsactiviteiten voor de gespecialiseerde detailhandel,meers.aurelie@gmail.com,+32497394466,,BAET
+1034.114.624,"Siwoku, Matteo",AC,000,09-02-2026,"Dreefstraat(GTS) 24, 3300 Tienen",Dreefstraat(GTS) 24,3300,Tienen,85599,Overige vormen van onderwijs,,,,BAET
+1034.115.020,"Bruneel, Tuur",AC,000,09-02-2026,"Rodestraat 1 A000, 8630 Veurne",Rodestraat 1 A000,8630,Veurne,72109,Overig speur- en ontwikkelingswerk op natuurwetenschappelijk gebied,,,,BAET
+1034.115.812,"Meurillon, Guillaume",AC,000,09-02-2026,"Cranckbestierstraat 1, 8970 Poperinge",Cranckbestierstraat 1,8970,Poperinge,95210,Reparatie en onderhoud van consumentenelektronica,,,,BAET
+1034.116.010,"Simonis, Tyron",AC,000,09-02-2026,,,,,,,,,,
+1034.117.097,"Depauw, Pierre",AC,000,09-02-2026,"Marionetten(Kor) 30, 8500 Kortrijk",Marionetten(Kor) 30,8500,Kortrijk,60390,Andere activiteiten op het gebied van de verspreiding van inhoud,,,,BAET
+1034.117.196,"Cioran, Iosif-Andrei",AC,000,09-02-2026,"Ter Perre 58A, 8530 Harelbeke",Ter Perre 58A,8530,Harelbeke,41001,Algemene bouw van residentiële gebouwen,,,,BAET
+1034.118.681,"Jescu, Matias",AC,000,09-02-2026,"Waarbeek 20, 1730 Asse",Waarbeek 20,1730,Asse,4324003,"Overige installaties (inclusief accessoires), neg",jescumatias@gmail.com,+32487560725,,BAET
+1034.119.473,"Loyens, Maarten",AC,000,09-02-2026,"Tongersesteenweg 181, 3770 Riemst",Tongersesteenweg 181,3770,Riemst,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",,,,BAET
+1034.120.661,"Sock, Penda",AC,000,09-02-2026,"Minnezang(LIN) 10, 3210 Lubbeek",Minnezang(LIN) 10,3210,Lubbeek,7810005,"Agentschap voor fotomodellen, mannequins, hostessen en dergelijke",,,,BAET
+1034.121.651,"Kurutepe, Mujgan",AC,000,09-02-2026,"Driesstraat 70, 9240 Zele",Driesstraat 70,9240,Zele,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.123.829,"Bauwelinckx, Johanne",AC,000,09-02-2026,"de Ghellincklaan(NDW) 26, 2200 Herentals",de Ghellincklaan(NDW) 26,2200,Herentals,59113,"Productie van video en film, muv bioscoop- en televisiefilms",,,,BAET
+1034.124.522,"Louchaert, Jorim",AC,000,09-02-2026,"Krombekestraat 78, 8970 Poperinge",Krombekestraat 78,8970,Poperinge,47279,"Overige detailhandel in voedingsmiddelen, neg",,,,BAET
+1034.126.896,"Kadziela, Andzelika",AC,000,09-02-2026,"Nieuwstraat 66 301, 9990 Maldegem",Nieuwstraat 66 301,9990,Maldegem,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1034.127.589,"Soultanbeieff, Serge",AC,000,09-02-2026,"Rue du Plope 10, 4000 Liège",Rue du Plope 10,4000,Liège,69201,Activiteiten van (gecertificeerde) (fiscaal) accountants,,,,BAET
+1034.128.183,"Bruggeman, Jana",AC,000,09-02-2026,"Windgatstraat 20, 9971 Kaprijke",Windgatstraat 20,9971,Kaprijke,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.128.975,"Lallemand, Valentin",AC,000,09-02-2026,"Marche, Aux Bois d'en Bas 51, 6900 Marche-en-Famenne","Marche, Aux Bois d'en Bas 51",6900,Marche-en-Famenne,18120,Overige activiteiten op het gebied van drukwerk,,+32471567720,,BAET
+1034.129.569,"Provoost, Alexander",AC,000,09-02-2026,"August Van de Wielelei 230, 2100 Antwerpen",August Van de Wielelei 230,2100,Antwerpen,90111,Literaire creatie,dex@writtenbydex.com,,,BAET
+1034.130.064,"Mouallali, Yassine",AC,000,09-02-2026,"Begonialaan 13 1, 1853 Grimbergen",Begonialaan 13 1,1853,Grimbergen,74120,Grafisch ontwerp en visuele communicatie,,,,BAET
+1034.130.460,"Rasidovic, Aleks",AC,000,09-02-2026,"Rue des Raines 77, 4800 Verviers",Rue des Raines 77,4800,Verviers,47910,Bemiddelingsactiviteiten in verband met de niet-gespecialiseerde detailhandel,,,,BAET
+1034.130.757,"Rombouts, Sterre",AC,000,09-02-2026,"Ter Sneeuw 1, 2550 Kontich",Ter Sneeuw 1,2550,Kontich,74120,Grafisch ontwerp en visuele communicatie,sterrerombouts@icloud.com,+32478133395,,BAET
+1034.130.856,"Lo Jacono, Francesco",AC,000,09-02-2026,"Grand'Rue 73, 6061 Charleroi",Grand'Rue 73,6061,Charleroi,56112,"Activiteiten van eetgelegenheden met beperkte bediening, muv mobiele eetgelegenheden",,,,BAET
+1034.131.747,"Noirot, Mathilde",AC,000,09-02-2026,"Wedrennenlaan 12, 1050 Elsene",Wedrennenlaan 12,1050,Elsene,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+1034.132.539,"Dhimoila, Spiridon",AC,000,09-02-2026,"Rue de la Grande Chenevière 208 21, 6001 Charleroi",Rue de la Grande Chenevière 208 21,6001,Charleroi,90130,Andere vormen van creatie van kunst,,,,BAET
+1034.133.925,"Willems, Jonathan",AC,000,09-02-2026,"Rue de l'Hospice 57, 4040 Herstal",Rue de l'Hospice 57,4040,Herstal,56120,Activiteiten van mobiele eetgelegenheden,,,,BAET
+1034.134.024,"Charlier, Antoine",AC,000,09-02-2026,"Antoine Delporteplein 8 RC, 1060 Sint-Gillis (bij-Brussel)",Antoine Delporteplein 8 RC,1060,Sint-Gillis (bij-Brussel),68321,Activiteiten van syndici van onroerend goed,ant.charlier@gmail.com,+32493458836,,BAET
+1034.135.509,"Deprez, Matis",AC,000,09-02-2026,"Zeger van Heulestraat(Heu) 10, 8501 Kortrijk",Zeger van Heulestraat(Heu) 10,8501,Kortrijk,35400,Activiteiten van makelaars en agenten voor elektriciteit en aardgas,,,,BAET
+1034.135.905,"Gladychev, Maxim",AC,000,09-02-2026,"Groenweg(Bel) 33 B, 8510 Kortrijk",Groenweg(Bel) 33 B,8510,Kortrijk,61200,Wederverkoop van telecommunicatie en bemiddelingsactiviteiten in verband met telecommunicatie,,,,BAET
+1034.136.301,"Soetaert, Heidi",AC,000,09-02-2026,"Waalbeekstraat 7, 9870 Zulte",Waalbeekstraat 7,9870,Zulte,35400,Activiteiten van makelaars en agenten voor elektriciteit en aardgas,,,,BAET
+1034.136.794,"Deligne, Sarah",AC,000,09-02-2026,"Rue de Ressaix(BIN) 41, 7130 Binche",Rue de Ressaix(BIN) 41,7130,Binche,9622003,Manicure en pedicure,,,,BAET
+1034.137.883,"Cretu, Andrei-Ionut",AC,000,09-02-2026,"Veurnestraat(Kok) 2, 8670 Koksijde",Veurnestraat(Kok) 2,8670,Koksijde,43910,Metselwerk,,,,BAET
+1034.138.180,"Lingurar, Marta",AC,000,09-02-2026,"Rue des Brasseurs 17, 6200 Châtelet",Rue des Brasseurs 17,6200,Châtelet,9622003,Manicure en pedicure,,,,BAET
+1034.138.675,"Carci, Andrei",AC,000,09-02-2026,"Rue Marcel Creusiaux 3, 6041 Charleroi",Rue Marcel Creusiaux 3,6041,Charleroi,43120,Bouwrijp maken van terreinen,,,,BAET
+1034.139.269,"Goldberg, Arthur",AC,000,09-02-2026,"Vanderschrickstraat 111, 1060 Sint-Gillis (bij-Brussel)",Vanderschrickstraat 111,1060,Sint-Gillis (bij-Brussel),86997,"Activiteiten van shiatsu, thai massage , watsu, tuina qigong",,,,BAET
+1034.139.368,"Plu, Jelle",AC,000,09-02-2026,"Neerstraat 170 A, 3980 Tessenderlo-Ham",Neerstraat 170 A,3980,Tessenderlo-Ham,5621001,"Klaarmaken, thuisbezorgen en eventueel serveren van maaltijden en bereide schotels",,,,BAET
+1034.142.041,"Chirilǎ, Cosmin",AC,000,09-02-2026,"Ferdinand Campinestraat 46, 1831 Machelen (Brab.)",Ferdinand Campinestraat 46,1831,Machelen (Brab.),4321102,Installatie van de bedrading voor telefooninstallaties en computersystemen,,,,BAET
+1034.142.437,"Hernaert, Emilio",AC,000,09-02-2026,"Ziekelingenstraat 33 C000, 3000 Leuven",Ziekelingenstraat 33 C000,3000,Leuven,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.144.318,"Vermeersch, Urson",AC,000,09-02-2026,"Bijenstraat 28, 8792 Waregem",Bijenstraat 28,8792,Waregem,74120,Grafisch ontwerp en visuele communicatie,,,,BAET
+1034.144.417,"Rozenbrand, Britt",AC,000,09-02-2026,"Olmenstraat 10, 2381 Ravels",Olmenstraat 10,2381,Ravels,47715,Detailhandel in kledingaccessoires,,,,BAET
+1034.146.395,"Baeté, Canigia",AC,000,09-02-2026,"Nukkerstraat 100, 8450 Bredene",Nukkerstraat 100,8450,Bredene,77224,"Verhuur en lease van textiel, kleding, sieraden en schoeisel",,,,BAET
+1034.147.583,"Merci, Morgane",AC,000,09-02-2026,"Loboslaan 53, 9080 Lochristi",Loboslaan 53,9080,Lochristi,85510,Sport- en recreatieonderwijs,morganemerci@gmail.com,+32471415653,,BAET
+1034.148.573,"Van Eeckhaut, Mita",AC,000,09-02-2026,"Callensstraat 24, 2600 Antwerpen",Callensstraat 24,2600,Antwerpen,74120,Grafisch ontwerp en visuele communicatie,,,,BAET
+1034.149.365,"Janssens, Victor",AC,000,09-02-2026,"Steenbakkerijen 41, 2845 Niel",Steenbakkerijen 41,2845,Niel,81300,Landschapsverzorging,,,,BAET
+1034.149.464,"Moscatiello, Mauro",AC,000,09-02-2026,"Priesterse Heidestraat 82, 3560 Lummen",Priesterse Heidestraat 82,3560,Lummen,43331,Plaatsen van vloer- en wandtegels,,,,BAET
+1034.154.018,"Guidoux, Kristopher",AC,000,09-02-2026,"Ernest Gossartstraat 43, 1180 Ukkel",Ernest Gossartstraat 43,1180,Ukkel,73300,Activiteiten van adviesbureaus op het gebied van public relations en communicatie,kristopher.guidoux@gmail.com,+33635252914,,BAET
+1034.155.107,"Goman, Don",AC,000,09-02-2026,"Sleepstraat 150, 9000 Gent",Sleepstraat 150,9000,Gent,47793,"Detailhandel in andere tweedehandsgoederen, muv tweedehandskleding",,,,BAET
+1034.155.897,"Paternostre, Alisson",AC,000,09-02-2026,"Rue des Déportés(M) 38, 7070 Le Roeulx",Rue des Déportés(M) 38,7070,Le Roeulx,86940,Activiteiten van verpleegkundigen en verloskundigen,infi.ali.soins@gmail.com,+32491506340,,BAET
+1034.156.194,"Lombart, Ruben",AC,000,09-02-2026,"Egide Winteroystraat 51, 1082 Sint-Agatha-Berchem",Egide Winteroystraat 51,1082,Sint-Agatha-Berchem,85592,Beroepsopleiding,lombart.ruben@icloud.com,+32474540434,,BAET
+1034.157.184,"Zain Aldin, Mohammed",AC,000,09-02-2026,"Philippe Piermezstraat 7 1.00, 1081 Koekelberg",Philippe Piermezstraat 7 1.00,1081,Koekelberg,43230,Installatie van isolatie,,,,BAET
+1034.159.758,"Mens, Lemon",AC,000,09-02-2026,"Mollemansstraat 14 C, 2260 Westerlo",Mollemansstraat 14 C,2260,Westerlo,43212,Elektrotechnische installatiewerken van nijverheidsinrichtingen,,,,BAET
+1034.160.451,"Marchouh, Ayman",AC,000,09-02-2026,"Gijselsstraat 157, 2140 Antwerpen",Gijselsstraat 157,2140,Antwerpen,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1034.160.748,"van Leeuwen, Anouska",AC,000,09-02-2026,"Rue de Bure,Lesterny 9, 6953 Nassogne","Rue de Bure,Lesterny 9",6953,Nassogne,86951,Activiteiten op het gebied van kinesitherapie,,,,BAET
+1034.161.144,"Kalender, Dilara",AC,000,09-02-2026,"Brugsevaart 16, 9030 Gent",Brugsevaart 16,9030,Gent,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1034.162.530,"Preda, Viorel",AC,000,09-02-2026,"Mijl 11B 9, 2500 Lier",Mijl 11B 9,2500,Lier,8122001,"Reinigen van het interieur van allerlei gebouwen : kantoren, fabrieken, werkplaatsen, allerlei commerciële gebouwen, appartementsgebouwen, enz",,,,BAET
+1034.162.629,"Dardenne, Thomas",AC,000,09-02-2026,"Rue d' Avret, Aub. 10, 5660 Couvin","Rue d' Avret, Aub. 10",5660,Couvin,01610,Ondersteunende activiteiten in verband met de teelt van gewassen,dardennethomas1985@gmail.com,+32471094028,,BAET
+1034.164.213,"Jeandrain, Justine",AC,000,09-02-2026,"Rue Adelin-Beguin,S.-St-L. 9, 5070 Fosses-la-Ville","Rue Adelin-Beguin,S.-St-L. 9",5070,Fosses-la-Ville,86951,Activiteiten op het gebied van kinesitherapie,,,,BAET
+1034.165.795,"Nys, Joël",AC,000,09-02-2026,"Hellenhoek 1, 8587 Spiere-Helkijn",Hellenhoek 1,8587,Spiere-Helkijn,81300,Landschapsverzorging,nysj.services@hotmail.com,+32477696495,,BAET
+1034.166.290,"Mesterom, Piero",AC,000,09-02-2026,"Krindaal 5, 3790 Voeren",Krindaal 5,3790,Voeren,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.166.785,"Schöler, Thibault",AC,000,09-02-2026,"Rue Nouvelle,Pin 9a, 6810 Chiny","Rue Nouvelle,Pin 9a",6810,Chiny,95320,Reparatie en onderhoud van motorfietsen,thibaultscholer@hotmail.fr,+32483296405,,BAET
+1034.167.676,"De Schepper, Mateo",AC,000,09-02-2026,"Lijsterbessenlaan(BEV) 2, 9120 Beveren-Kruibeke-Zwijndrecht",Lijsterbessenlaan(BEV) 2,9120,Beveren-Kruibeke-Zwijndrecht,6831001,"Bemiddeling bij de aankoop, verkoop en verhuur van onroerend goed",,,,BAET
+1034.167.874,"Jadot, Marin",AC,000,09-02-2026,"Rue de Rochefort 58 2, 6927 Tellin",Rue de Rochefort 58 2,6927,Tellin,81300,Landschapsverzorging,mjadot12@gmail.com,+32468371275,,BAET
+1034.168.171,"Kaninda Lumu, Bibiche",AC,000,09-02-2026,"Quai de Rome 96 21, 4000 Liège",Quai de Rome 96 21,4000,Liège,88101,"Activiteiten van bejaardenzorg aan huis, muv (thuis)verpleging",,,,BAET
+1034.169.161,"Drugman, Maxime",AC,000,09-02-2026,"Rue de l' Avenir(ST) 24, 6182 Courcelles",Rue de l' Avenir(ST) 24,6182,Courcelles,82990,"Overige zakelijke dienstverlening, neg",drugmax2011@hotmail.com,+32493147599,,BAET
+1034.173.715,"Clarino, Julien",AC,000,09-02-2026,"Rue de l'Espoir 112 4.2, 4030 Liège",Rue de l'Espoir 112 4.2,4030,Liège,4332006,"Montage van buiten- en binnenschrijnwerk in metaal : deuren, vensters, kozijnen, trappen, muurkasten, inbouwkeukens, winkelinrichtingen, enz",clarino.pro@gmail.com,+32497876164,,BAET
+1034.176.188,"Mitrik, Illia",AC,000,09-02-2026,"Groot-Bijgaardenstraat 119 1e-E, 1620 Drogenbos",Groot-Bijgaardenstraat 119 1e-E,1620,Drogenbos,43320,Schrijnwerk,,,,BAET
+1034.177.079,"Snaet, Thaïsa",AC,000,09-02-2026,"Heidewegel(B) 20, 9290 Berlare",Heidewegel(B) 20,9290,Berlare,1107002,"Vervaardiging van niet-alcoholische dranken, muv bier en alcoholvrije wijn  : natuurlijk mineraalwater,  water met toegevoegde zoetstoffen en/of gearomatiseerd water: limonade, cola, tonics, enz",,,,BAET
+1034.179.950,"Borkowski, Patryk",AC,000,09-02-2026,"Rotterdamstraat 48, 1080 Sint-Jans-Molenbeek",Rotterdamstraat 48,1080,Sint-Jans-Molenbeek,63100,"Computerinfrastructuur, gegevensverwerking, hosting en aanverwante activiteiten",patryk.bski@gmail.com,+32483495203,,BAET
+1034.180.247,"Lammens, Shauni",AC,000,09-02-2026,"Presse 44, 9550 Herzele",Presse 44,9550,Herzele,93299,"Overige recreatie- en ontspanningsactiviteiten, neg",,,,BAET
+1034.181.039,"Bouaich, Nihad",AC,000,09-02-2026,"Jean Preckherstraat 21 0, 1190 Vorst",Jean Preckherstraat 21 0,1190,Vorst,86996,Activiteiten op het gebied van logopedie,,,,BAET
+1034.181.534,"Vanderstraeten, Lander",AC,000,09-02-2026,"Jan Botermanstraat 10, 9000 Gent",Jan Botermanstraat 10,9000,Gent,8130001,Snoeien van bomen en heggen,,,,BAET
+1034.183.217,"Lorga, Andrei-madalin",AC,000,09-02-2026,"Wiekevorst-Dorp(WIE) 36, 2222 Heist-op-den-Berg",Wiekevorst-Dorp(WIE) 36,2222,Heist-op-den-Berg,8122002,Lappen van ramen,,,,BAET
+1034.185.492,"PITARIU, Laurențiu",AC,000,09-02-2026,"Kleine Dalstraat 42, 1210 Sint-Joost-ten-Node",Kleine Dalstraat 42,1210,Sint-Joost-ten-Node,43120,Bouwrijp maken van terreinen,,,,BAET
+1034.187.769,"Ferencz, Gheorghe",AC,000,09-02-2026,"Brusselsesteenweg 92 101, 1730 Asse",Brusselsesteenweg 92 101,1730,Asse,43222,"Installatie van verwarming, klimaatregeling, koeling en ventilatie  aangedreven door elektriciteit",,,,BAET
+1034.188.759,"Montasser, Jasser",AC,000,09-02-2026,"Rue Sainte-Marguerite 4, 4000 Liège",Rue Sainte-Marguerite 4,4000,Liège,47241,Detailhandel in brood en banketbakkerswerk (koude bakkers),jmontasser@hotmail.com,,,BAET
+1034.192.125,"Ibrahim, Modupe",AC,000,09-02-2026,"Bilzersteenweg 18A, 3730 Bilzen-Hoeselt",Bilzersteenweg 18A,3730,Bilzen-Hoeselt,88101,"Activiteiten van bejaardenzorg aan huis, muv (thuis)verpleging",,,,BAET
+1034.192.818,"Leszczynski, Aurélie",AC,000,09-02-2026,"Rue de Tilleur 259, 4420 Saint-Nicolas",Rue de Tilleur 259,4420,Saint-Nicolas,68322,Schatten en evalueren van onroerend goed voor een vast bedrag of op contractbasis,lesz.aure@gmail.com,,,BAET
+1034.195.885,"Druchuk, Kostiantyn",AC,000,09-02-2026,"Zuidlaan 77, 1000 Brussel",Zuidlaan 77,1000,Brussel,81210,Algemene reiniging van gebouwen,kostiadruciuc@gmail.com,,,BAET
+1034.202.716,"Serour, Amira",AC,000,09-02-2026,"Amsterdamstraat 29, 8400 Oostende",Amsterdamstraat 29,8400,Oostende,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1034.204.003,"Prévost, Lewis",AC,000,09-02-2026,"Lorkenhof 16, 3290 Diest",Lorkenhof 16,3290,Diest,9529006,Afstemmen van piano's en andere muziekinstrumenten,,,,BAET
+1034.215.582,"Chelaru, George",AC,000,09-02-2026,"Kerkplein 25, 1930 Zaventem",Kerkplein 25,1930,Zaventem,49410,Goederenvervoer over de weg,,,,BAET
+1034.216.374,"Copette, Sarah",AC,000,09-02-2026,"Rue de Pontillas, Forv. 89, 5380 Fernelmont","Rue de Pontillas, Forv. 89",5380,Fernelmont,82990,"Overige zakelijke dienstverlening, neg",prive.sarahcopette@gmail.com,+32497298931,,BAET
+1034.218.354,"Ciulică, Dan",AC,000,09-02-2026,"Eeckelaersstraat 8 ARR, 1210 Sint-Joost-ten-Node",Eeckelaersstraat 8 ARR,1210,Sint-Joost-ten-Node,81220,Overige reiniging van gebouwen; industriële reiniging,ciulicamarian6@gmail.com,,,BAET
+1034.219.839,"Fritsche, Stéphane",AC,000,09-02-2026,"Rue Baron 123, 4460 Grâce-Hollogne",Rue Baron 123,4460,Grâce-Hollogne,71113,Activiteiten van stedebouwkundige en tuin- en landschapsarchitecten,fritschestephane30@gmail.com,+32479744770,,BAET
+1034.222.215,"Rivolta, Alice",AC,000,09-02-2026,"Andrée Geulenstraat 20, 1050 Elsene",Andrée Geulenstraat 20,1050,Elsene,69101,Activiteiten van advocaten,,,,BAET
+1034.224.985,"Negrea, Denis-Mihaita",AC,000,09-02-2026,"de Robianostraat 138, 2150 Antwerpen",de Robianostraat 138,2150,Antwerpen,43221,Sanitaire werkzaamheden,,,,BAET
+1034.227.757,"Agram, Youssef",AC,000,09-02-2026,"Thujastraat 32 6, 1170 Watermaal-Bosvoorde",Thujastraat 32 6,1170,Watermaal-Bosvoorde,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",agram.youss@gmail.com,+32460956901,,BAET
+1034.228.945,"Savu, Marius",AC,000,09-02-2026,"Emile Delvastraat 86 b003, 1020 Brussel",Emile Delvastraat 86 b003,1020,Brussel,43230,Installatie van isolatie,,,,BAET
+1034.229.044,"Capelle, Jeanne",AC,000,09-02-2026,"Avenue du Petit-Bourgogne 136, 4000 Liège",Avenue du Petit-Bourgogne 136,4000,Liège,69101,Activiteiten van advocaten,,,,BAET
+0764.850.740,"Roggeman, Benno",AC,000,08-02-2026,"Statiestraat 53, 9180 Lokeren",Statiestraat 53,9180,Lokeren,49410,Goederenvervoer over de weg,,,,BAET
+1009.361.214,"Pollet, Loïc",AC,000,08-02-2026,,,,,,,,,,
+1033.814.815,"Smits, Annemie",AC,000,08-02-2026,"De Wissel 3, 2980 Zoersel",De Wissel 3,2980,Zoersel,4755902,Gespecialiseerde detailhandel in geschenken mbt de woninginrichting,,,,BAET
+1033.832.532,"Hasan, Mustafa",AC,000,08-02-2026,"Schildersstraat 33, 8800 Roeselare",Schildersstraat 33,8800,Roeselare,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+1033.939.925,"Rivituso, Anthony",AC,000,08-02-2026,"Zwarte Molenstraat(E) 14 A000, 1671 Pepingen",Zwarte Molenstraat(E) 14 A000,1671,Pepingen,4321102,Installatie van de bedrading voor telefooninstallaties en computersystemen,,,,BAET
+1034.115.911,"Van der Biest, Joffre",AC,000,08-02-2026,"Oudendries 10, 9550 Herzele",Oudendries 10,9550,Herzele,47715,Detailhandel in kledingaccessoires,,,,BAET
+1034.117.295,"Vanderbemden, Kelly",AC,000,08-02-2026,"Rue du Centre 12, 4460 Grâce-Hollogne",Rue du Centre 12,4460,Grâce-Hollogne,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1034.117.691,"Moreau, Michel",AC,000,08-02-2026,"Rue de Tongres(VIS) 6 B 2, 4600 Visé",Rue de Tongres(VIS) 6 B 2,4600,Visé,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.118.285,"Igabe Umufasha, Christelle",AC,000,08-02-2026,"Wijngaardstraat 12, 1190 Vorst",Wijngaardstraat 12,1190,Vorst,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1034.122.542,"Dams, Jarne",AC,000,08-02-2026,"Lintsesteenweg 315, 2570 Duffel",Lintsesteenweg 315,2570,Duffel,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1034.182.326,"Maccarrone, Luca",AC,000,08-02-2026,"Rue du Braquet 82, 6061 Charleroi",Rue du Braquet 82,6061,Charleroi,71121,"Activiteiten van ingenieurs en aanverwante technische adviseurs, exclusief landmeters-experts",,,,BAET
+0845.877.414,"Tytgat, Olivier",AC,000,07-02-2026,"Cour des Mâh'nedjes 3, 4163 Anthisnes",Cour des Mâh'nedjes 3,4163,Anthisnes,85599,Overige vormen van onderwijs,,,,BAET
+1034.064.540,"Noel, Tom",AC,000,07-02-2026,"Rue de la Province 41, 4100 Seraing",Rue de la Province 41,4100,Seraing,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,tom.noel4100@gmail.com,+32492128048,,BAET
+1034.086.712,"Thomas, Alison",AC,000,07-02-2026,"Leuvensesteenweg 377, 2800 Mechelen",Leuvensesteenweg 377,2800,Mechelen,96992,Plaatsen van tatoeages en piercings,,,,BAET
+1034.110.961,"Kinet, Gabrielle",AC,000,07-02-2026,"Route de Philippeville 298, 6010 Charleroi",Route de Philippeville 298,6010,Charleroi,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",gabrielle-kinet@hotmail.com,+32472796088,,BAET
+1034.112.149,"Aerts, Sean",AC,000,07-02-2026,"Boekweitstraat 27, 3660 Oudsbergen",Boekweitstraat 27,3660,Oudsbergen,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1034.114.129,"Chauvel, Yanis",AC,000,07-02-2026,"Rue Gustave Culot(LV) 46, 5170 Profondeville",Rue Gustave Culot(LV) 46,5170,Profondeville,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,yanis.chauvel@linkedon.fr,+32487476392,,BAET
+1034.119.869,"Chan, Hiu",AC,000,07-02-2026,"Indiëstraat 35 11, 2000 Antwerpen",Indiëstraat 35 11,2000,Antwerpen,90120,Creatie van beeldende kunsten,,,,BAET
+1034.120.859,"Synaeve, Giles",AC,000,07-02-2026,"Bloemendal 29, 1700 Dilbeek",Bloemendal 29,1700,Dilbeek,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+1034.123.037,"Krasteva, Valentina",AC,000,07-02-2026,"Joseph Smeetslaan(M) 7, 3630 Maasmechelen",Joseph Smeetslaan(M) 7,3630,Maasmechelen,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",,,,BAET
+1034.123.730,"Mączka, Paulina",AC,000,07-02-2026,"Driekoningenstraat 78 101, 9100 Sint-Niklaas",Driekoningenstraat 78 101,9100,Sint-Niklaas,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.136.103,"Fedorciuc, Vasile",AC,000,07-02-2026,"Rue Marcel Creusiaux 3, 6041 Charleroi",Rue Marcel Creusiaux 3,6041,Charleroi,4324004,Algemene bouwinstallatie,,,,BAET
+1034.214.097,"Ennaji, El",AC,000,07-02-2026,"Korte Gasthuisstraat 36, 2300 Turnhout",Korte Gasthuisstraat 36,2300,Turnhout,95320,Reparatie en onderhoud van motorfietsen,h.ennnaji@hotmail.com,0499811569,,BAET
+0505.744.538,"Debèque, David",AC,000,06-02-2026,"Rue du Cheval Blanc(LUT) 29, 6238 Pont-à-Celles",Rue du Cheval Blanc(LUT) 29,6238,Pont-à-Celles,46832,Groothandel in hout,,,,BAET
+0540.593.074,"Lawson, Latévi",AC,000,06-02-2026,"Wolfaardstraat 41, 8800 Roeselare",Wolfaardstraat 41,8800,Roeselare,5911301,"Productie en realisatie van publicitaire films en promotiefilms, films over technische onderwerpen of over bedrijven, films met educatieve inhoud of voor vormingsdoeleinden, videoclips",,,,BAET
+0598.717.949,"Yildirim, Sibel",AC,000,06-02-2026,"Hoefbladstraat 71, 3583 Beringen",Hoefbladstraat 71,3583,Beringen,9622002,Huidverzorging en epileren,,,,BAET
+0703.922.169,"Van de Keere, Jo",AC,000,06-02-2026,"Korte Ridderstraat 24, 2800 Mechelen",Korte Ridderstraat 24,2800,Mechelen,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+0707.469.696,"Deferme, Eric",AC,000,06-02-2026,"Schansvijverstraat 28, 3581 Beringen",Schansvijverstraat 28,3581,Beringen,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+0723.864.973,"Cyusa Simpunga, Pacifique",AC,000,06-02-2026,"Landerijenstraat 18, 1731 Asse",Landerijenstraat 18,1731,Asse,73110,Activiteiten van reclamebureaus,cyusapacifique@gmail.com,+32489639692,,BAET
+0747.794.972,"Baginski, Adam",AC,000,06-02-2026,"Groenlaan 15, 1560 Hoeilaart",Groenlaan 15,1560,Hoeilaart,43120,Bouwrijp maken van terreinen,,,,BAET
+0755.762.533,"Verbrugghe, Thijs",AC,000,06-02-2026,"Staatsbaan 135, 8610 Kortemark",Staatsbaan 135,8610,Kortemark,43341,Schilderen van gebouwen,,,,BAET
+0867.120.315,"Goedert, Nathalie",AC,000,06-02-2026,"Refat 8, 4970 Stavelot",Refat 8,4970,Stavelot,96995,Pensions voor huisdieren,nathalie.goedert@outlook.com,+32494698596,,BAET
+1017.985.702,"Avetisyan, Harutyun",AC,000,06-02-2026,"Koningin Fabiolalaan 1 B001, 9990 Maldegem",Koningin Fabiolalaan 1 B001,9990,Maldegem,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1033.904.489,"Bulckaen, Bas",AC,000,06-02-2026,"Dadizelestraat 29 A000, 8940 Wervik",Dadizelestraat 29 A000,8940,Wervik,73110,Activiteiten van reclamebureaus,bas.bulckaen2@gmail.com,0470328762,,BAET
+1033.933.391,"Foucart, Aurélie",AC,000,06-02-2026,"Sterrebergstraat(Aal) 23, 8511 Kortrijk",Sterrebergstraat(Aal) 23,8511,Kortrijk,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.989.811,"El Kajouai Salihi, Mounir",AC,000,06-02-2026,"Weverijstraat 10, 9500 Geraardsbergen",Weverijstraat 10,9500,Geraardsbergen,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1034.065.827,"Chaengsrisawang, Orathip",AC,000,06-02-2026,"Johannes Schrantstraat 76, 9000 Gent",Johannes Schrantstraat 76,9000,Gent,9623002,"Diensten in verband met het lichamelijk welzijn, zoals verleend in inrichtingen voor thalassotherapie, kuuroorden, Turkse baden, sauna's, stoombaden, massagesalons, enz",,,,BAET
+1034.067.114,"Delehouzée, Vanessa",AC,000,06-02-2026,"Berchemweg 369, 9700 Oudenaarde",Berchemweg 369,9700,Oudenaarde,96994,Africhten van huisdieren,,,,BAET
+1034.072.458,"Vigo, Delores",AC,000,06-02-2026,"Ziepstraat 7, 3680 Maaseik",Ziepstraat 7,3680,Maaseik,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1034.073.448,"Roche, Christelle",AC,000,06-02-2026,"Renier Chalonstraat 36 4e, 1050 Elsene",Renier Chalonstraat 36 4e,1050,Elsene,96999,Overige persoonlijke diensten,,,,BAET
+1034.078.594,"Bolle, David",AC,000,06-02-2026,"Bollewerkstraat 91 A, 9031 Gent",Bollewerkstraat 91 A,9031,Gent,8130001,Snoeien van bomen en heggen,,,,BAET
+1034.083.445,"De Backer, Arnaut",AC,000,06-02-2026,"Wolfshaegen 132, 3040 Huldenberg",Wolfshaegen 132,3040,Huldenberg,43211,Algemene elektrotechnische installatiewerken,,,,BAET
+1034.090.175,"Zálnoky, Krisztina",AC,000,06-02-2026,"Garibaldistraat 94, 1060 Sint-Gillis (bij-Brussel)",Garibaldistraat 94,1060,Sint-Gillis (bij-Brussel),85510,Sport- en recreatieonderwijs,kriszti.zalnoky@gmail.com,+32492467875,,BAET
+1034.094.630,"Temmerman, Robbe",AC,000,06-02-2026,"Hemelrijkstraat 30, 9700 Oudenaarde",Hemelrijkstraat 30,9700,Oudenaarde,90111,Literaire creatie,,,,BAET
+1034.096.115,"Barberot, Jenna",AC,000,06-02-2026,"Guillaume Stocqstraat 35 2e, 1050 Elsene",Guillaume Stocqstraat 35 2e,1050,Elsene,90399,"Andere ondersteunende activiteiten voor scheppende en uitvoerende kunst, neg",,,,BAET
+1034.097.303,"Es, Alexandre",AC,000,06-02-2026,"Woluweveld 68, 1932 Zaventem",Woluweveld 68,1932,Zaventem,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,alexandre.es2003@gmail.com,+32493820051,,BAET
+1034.100.667,"Dejonckheere, Céline",AC,000,06-02-2026,"Rue Léon Desmottes(FB) 14, 7911 Frasnes-lez-Anvaing",Rue Léon Desmottes(FB) 14,7911,Frasnes-lez-Anvaing,69102,Activiteiten van notarissen,,,,BAET
+1034.100.964,"Vandooren, Stijn",AC,000,06-02-2026,"Grepstraat 7, 9820 Merelbeke-Melle",Grepstraat 7,9820,Merelbeke-Melle,33140,Reparatie en onderhoud van elektrische apparatuur,,,,BAET
+1034.101.954,"Bernier, Cédric",AC,000,06-02-2026,"Everselkiezel 78, 3550 Heusden-Zolder",Everselkiezel 78,3550,Heusden-Zolder,01610,Ondersteunende activiteiten in verband met de teelt van gewassen,,,,BAET
+1034.102.053,"Swartebroeckx, Kizzy",AC,000,06-02-2026,"Merlegatveld 8, 2870 Puurs-Sint-Amands",Merlegatveld 8,2870,Puurs-Sint-Amands,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",,,,BAET
+1034.102.845,"Di Marco, Sergio",AC,000,06-02-2026,"Kievitplein 6, 3970 Leopoldsburg",Kievitplein 6,3970,Leopoldsburg,56210,Catering van evenementen,,,,BAET
+1034.103.538,"Romero Barba, Maria",AC,000,06-02-2026,"Waterloosesteenweg 1066, 1180 Ukkel",Waterloosesteenweg 1066,1180,Ukkel,86910,Activiteiten van medische beeldvorming en medische laboratoria,,,,BAET
+1034.116.307,"Von Kleinsorgen, Britta",AC,000,06-02-2026,"Normandylaan 13, 1933 Zaventem",Normandylaan 13,1933,Zaventem,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",,,,BAET
+1034.120.463,"Nsabiyakare, Mubarak",AC,000,06-02-2026,"Herfstzon 11, 2390 Malle",Herfstzon 11,2390,Malle,4771201,"Kleinhandel in bovenkleding (inclusief werkkleding, sportkleding en ceremoniekleding) van ongeacht welk materiaal (textielstoffen, breigoed, leer, bont, enz) voor heren",,,,BAET
+1034.120.562,"Perdang, Guillaume",AC,000,06-02-2026,"Heiseltstraat 4, 3890 Gingelom",Heiseltstraat 4,3890,Gingelom,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1034.122.839,"Fossé, Edouard",AC,000,06-02-2026,"Clos du Verger 2, 1471 Genappe",Clos du Verger 2,1471,Genappe,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1034.130.163,"Kirik, Dogan",AC,000,06-02-2026,"Rue de Visé 214, 4020 Liège",Rue de Visé 214,4020,Liège,56112,"Activiteiten van eetgelegenheden met beperkte bediening, muv mobiele eetgelegenheden",kirikdogan4646@icloud.com,,,BAET
+1034.131.252,"Kalli, Sofiane",AC,000,06-02-2026,"Rue du Chemin-de-Fer 4, 4020 Liège",Rue du Chemin-de-Fer 4,4020,Liège,5320001,"Verzamelen, vervoeren en afleveren van brieven, pakketpost en pakjes door andere bedrijven dan de nationale posterijen Er kan gebruik worden gemaakt van diverse takken van vervoer",,,,BAET
+1034.132.143,"Roumans, Yorrith",AC,000,06-02-2026,"Wijngaardstichel 34, 3620 Lanaken",Wijngaardstichel 34,3620,Lanaken,90393,"Gespecialiseerde beeld-, verlichtings- en geluidstechnieken",,,,BAET
+1034.132.638,"Bilia, Vadym",AC,000,06-02-2026,"Tarantellastraat 6 3eET, 1070 Anderlecht",Tarantellastraat 6 3eET,1070,Anderlecht,4324004,Algemene bouwinstallatie,,,,BAET
+1034.132.737,"Piron, Eef",AC,000,06-02-2026,"Wirkenlei 10, 2930 Brasschaat",Wirkenlei 10,2930,Brasschaat,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+1034.133.628,"Isci, Yasin",AC,000,06-02-2026,"Kogelstraat 1 1, 3590 Diepenbeek",Kogelstraat 1 1,3590,Diepenbeek,56111,Activiteiten van eetgelegenheden met volledige bediening,,,,BAET
+1034.135.311,"Talica, Georgian-Vladut",AC,000,06-02-2026,"Hugo Verriestlaan 8, 8820 Torhout",Hugo Verriestlaan 8,8820,Torhout,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.153.622,"De Grove, Kathleen",AC,000,06-02-2026,"Grande Ruelle,Warêt 31 3, 5310 Eghezée","Grande Ruelle,Warêt 31 3",5310,Eghezée,85592,Beroepsopleiding,degrove.kathleen@gmail.com,0491122733,,BAET
+1034.154.513,"Ungureanu, Claudiu-Ionut",AC,000,06-02-2026,"Brusselstraat 669, 1700 Dilbeek",Brusselstraat 669,1700,Dilbeek,41002,Algemene bouw van kantoorgebouwen,,,,BAET
+1034.158.372,"Lamberigts, Stef",AC,000,06-02-2026,"Hezerstraat (Mol) 3, 3640 Kinrooi",Hezerstraat (Mol) 3,3640,Kinrooi,95311,"Algemeen onderhoud en reparatie van auto's en lichte bestelwagens (<= 3,5 ton)",stef-lamberigts@hotmail.com,,,BAET
+1034.164.510,"Gouveia, Henrique",AC,000,06-02-2026,"Leuvensesteenweg 164 1etg, 1210 Sint-Joost-ten-Node",Leuvensesteenweg 164 1etg,1210,Sint-Joost-ten-Node,8122001,"Reinigen van het interieur van allerlei gebouwen : kantoren, fabrieken, werkplaatsen, allerlei commerciële gebouwen, appartementsgebouwen, enz",,,,BAET
+1034.169.062,"Theunissen, Noémie",AC,000,06-02-2026,"Rue de Maestricht(BER) 29, 4607 Dalhem",Rue de Maestricht(BER) 29,4607,Dalhem,86951,Activiteiten op het gebied van kinesitherapie,,,,BAET
+1034.171.537,"Janssens, Benoît-Claude",AC,000,06-02-2026,"Rue des Viaux(NN) 67, 5100 Namur",Rue des Viaux(NN) 67,5100,Namur,95100,Reparatie en onderhoud van computers en communicatieapparatuur,ben_jns@hotmail.com,+32472623164,,BAET
+1034.209.545,"Pizsu, Sandor",AC,000,06-02-2026,"Rue de Stier 8 3, 4357 Donceel",Rue de Stier 8 3,4357,Donceel,47551,Detailhandel in huismeubilair,,,,BAET
+1034.216.473,"PARFENI, GABRIEL COSMIN",AC,000,06-02-2026,"Hugo Verriestlaan 8, 8820 Torhout",Hugo Verriestlaan 8,8820,Torhout,81210,Algemene reiniging van gebouwen,,,,BAET
+0533.733.194,"Deckx, Pieter",AC,000,05-02-2026,"Pontfort 114, 2470 Retie",Pontfort 114,2470,Retie,01110,"Teelt van andere granen dan rijst, en van peulgewassen en oliehoudende zaden",,,,BAET
+0717.973.610,"Freysen, Kiala",AC,000,05-02-2026,,,,,,,,,,
+0754.525.881,"Van den Bosch, Pim",AC,000,05-02-2026,"Adrinkhovenlaan 94, 2150 Antwerpen",Adrinkhovenlaan 94,2150,Antwerpen,2899002,Vervaardiging van industrierobots voor specifieke doeleinden,,,,BAET
+0771.741.502,"Kalb, Christopher",AC,000,05-02-2026,"Rue de la Buse 46, 5140 Sombreffe",Rue de la Buse 46,5140,Sombreffe,33140,Reparatie en onderhoud van elektrische apparatuur,kalb.christopher@gmail.com,+32489424186,,BAET
+0790.910.383,"Istrătoaie, Sebastian",AC,000,05-02-2026,"Romeinseoprit 2, 1020 Brussel",Romeinseoprit 2,1020,Brussel,81210,Algemene reiniging van gebouwen,,,,BAET
+0792.796.836,"De Leenheer, Tim",AC,000,05-02-2026,"Achterstraat 35 A, 9800 Deinze",Achterstraat 35 A,9800,Deinze,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1009.555.808,"Bosschaerts, Loes",AC,000,05-02-2026,"Hertogstraat 80 101, 3001 Leuven",Hertogstraat 80 101,3001,Leuven,56210,Catering van evenementen,,,,BAET
+1034.000.994,"Goossen, Gabriel",AC,000,05-02-2026,"Uitbreidingstraat 570, 2600 Antwerpen",Uitbreidingstraat 570,2600,Antwerpen,49320,Personenvervoer over de weg zonder dienstregeling,,,,BAET
+1034.004.657,"De Winter, Victor",AC,000,05-02-2026,"Landweg 2, 2250 Olen",Landweg 2,2250,Olen,68329,"Overige bemiddeling in en beheer van onroerend goed voor een vast bedrag of op contractbasis, neg",,,,BAET
+1034.006.043,"Cheroutre, Niels",AC,000,05-02-2026,"Wilgenlaan 5, 8920 Langemark-Poelkapelle",Wilgenlaan 5,8920,Langemark-Poelkapelle,43221,Sanitaire werkzaamheden,,,,BAET
+1034.009.805,"Carelsbergh, Gust",AC,000,05-02-2026,"Broekstraat 98, 9150 Beveren-Kruibeke-Zwijndrecht",Broekstraat 98,9150,Beveren-Kruibeke-Zwijndrecht,10712,Ambachtelijke vervaardiging van brood en van vers banketbakkerswerk,,,,BAET
+1034.011.684,"Vandaele, Esmée",AC,000,05-02-2026,"Zwankendammestraat 34, 8380 Brugge",Zwankendammestraat 34,8380,Brugge,47711,Detailhandel in damesbovenkleding,info@macopine.be,+32495783358,,BAET
+1034.011.882,"Daouli El Moumeni, Oussama",AC,000,05-02-2026,"Hille 8, 8750 Wingene",Hille 8,8750,Wingene,4350002,Installatie van particuliere zwembaden (geprefabriceerd),,,,BAET
+1034.014.852,"Van Hombeeck, Rigo",AC,000,05-02-2026,"Eduard De Backerstraat 42, 2900 Schoten",Eduard De Backerstraat 42,2900,Schoten,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1034.018.020,"Al-Janabi, Abdullah",AC,000,05-02-2026,"Duinenstraat 184, 8450 Bredene",Duinenstraat 184,8450,Bredene,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1034.021.087,"Janssen, Seppe",AC,000,05-02-2026,"Weg naar As 128, 3680 Maaseik",Weg naar As 128,3680,Maaseik,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.022.770,"Vandelannoite, Jason",AC,000,05-02-2026,"Gentweg 68, 9971 Kaprijke",Gentweg 68,9971,Kaprijke,4618035,Handelsbemiddeling in sport- en kampeerartikelen spellen en speelgoed,,,,BAET
+1034.027.819,"Moussaten Jabir, Abdelmajid",AC,000,05-02-2026,"Turnhoutsebaan 160, 2140 Antwerpen",Turnhoutsebaan 160,2140,Antwerpen,96210,Kappers- en barbiersactiviteiten,,,,BAET
+1034.040.685,"Lemes de Oliveira, Paulo",AC,000,05-02-2026,"Kliniekstraat 120 1, 1070 Anderlecht",Kliniekstraat 120 1,1070,Anderlecht,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.047.021,"Seys, Victor",AC,000,05-02-2026,"Leopold Sabbestraat 104, 8930 Menen",Leopold Sabbestraat 104,8930,Menen,73110,Activiteiten van reclamebureaus,,,,BAET
+1034.050.088,"Vorhagen, Bernard",AC,000,05-02-2026,"Untere Ibern 24/2, 4700 Eupen",Untere Ibern 24/2,4700,Eupen,71121,"Activiteiten van ingenieurs en aanverwante technische adviseurs, exclusief landmeters-experts",,,,BAET
+1034.053.850,"Eerlings, Evi",AC,000,05-02-2026,"Brogelerweg 47, 3950 Bocholt",Brogelerweg 47,3950,Bocholt,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+1034.054.642,"Eldogan, Polat",AC,000,05-02-2026,"Rue Albert Lemaitre(CO) 201, 6180 Courcelles",Rue Albert Lemaitre(CO) 201,6180,Courcelles,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,polateldogan@outlook.com,+32488285955,,BAET
+1034.057.513,"Mensen, Sophie",AC,000,05-02-2026,"Juliaan Dillensstraat 28, 2018 Antwerpen",Juliaan Dillensstraat 28,2018,Antwerpen,74130,Interieurontwerp,,,,BAET
+1034.057.711,"Lourenço De Castro, Lucas",AC,000,05-02-2026,"Place Alphonse Favresse 34, 1310 La Hulpe",Place Alphonse Favresse 34,1310,La Hulpe,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1034.062.065,"Rommers, Gijs",AC,000,05-02-2026,"Ooievaarstraat 24, 3920 Lommel",Ooievaarstraat 24,3920,Lommel,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1034.065.332,"Romero Escalera, Rocío",AC,000,05-02-2026,"Félicien Ropsstraat 23 20, 1070 Anderlecht",Félicien Ropsstraat 23 20,1070,Anderlecht,86910,Activiteiten van medische beeldvorming en medische laboratoria,,,,BAET
+1034.093.046,"Aires Da Silva, Maria",AC,000,05-02-2026,"Herentalsebaan 338, 2100 Antwerpen",Herentalsebaan 338,2100,Antwerpen,74120,Grafisch ontwerp en visuele communicatie,mcairesdasilva@gmail.com,+32485514141,,BAET
+1034.119.275,"Van Buggenhout, Amber",AC,000,05-02-2026,"Stockholmstraat 47 201, 8400 Oostende",Stockholmstraat 47 201,8400,Oostende,18120,Overige activiteiten op het gebied van drukwerk,,,,BAET
+1034.127.787,"van den Broeck, Matthias",AC,000,05-02-2026,"Gravenstraat 10, 3220 Holsbeek",Gravenstraat 10,3220,Holsbeek,56400,Bemiddelingsactiviteiten in verband met eet- en drinkgelegenheden,,,,BAET
+1034.141.843,"Daris, Tim",AC,000,05-02-2026,"Maastrichterstraat 28, 3665 As",Maastrichterstraat 28,3665,As,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1034.142.635,"De Herdt, Julie",AC,000,05-02-2026,"Alfred Coolsstraat 28 1, 2020 Antwerpen",Alfred Coolsstraat 28 1,2020,Antwerpen,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1034.147.187,"Legros, Zoé",AC,000,05-02-2026,"Chemin de La Maison du Roi 1 A, 1380 Lasne",Chemin de La Maison du Roi 1 A,1380,Lasne,71111,Activiteiten van bouwarchitecten,z.legros.archi@gmail.com,+32471216508,,BAET
+1034.147.682,"Gonçalves Costa, Marcelo",AC,000,05-02-2026,"Doverstraat 90, 1070 Anderlecht",Doverstraat 90,1070,Anderlecht,82920,Activiteiten van verpakkingsbedrijven,,,,BAET
+1034.148.177,"Filip, Gheorghe",AC,000,05-02-2026,"Bosstraat 169 2, 1150 Sint-Pieters-Woluwe",Bosstraat 169 2,1150,Sint-Pieters-Woluwe,43120,Bouwrijp maken van terreinen,,,,BAET
+1034.156.491,"Calancea, Dorina",AC,000,05-02-2026,"Segherslaan 1 A, 1080 Sint-Jans-Molenbeek",Segherslaan 1 A,1080,Sint-Jans-Molenbeek,47761,"Detailhandel in bloemen, planten, zaden en kunstmeststoffen",,,,BAET
+1034.157.778,"D'hondt, Quinten",AC,000,05-02-2026,"Melingstraat 2B, 9990 Maldegem",Melingstraat 2B,9990,Maldegem,43320,Schrijnwerk,,,,BAET
+1034.160.055,"Lupu, Silviu",AC,000,05-02-2026,,,,,,,,,,
+1034.161.045,"Bogaerts, Aurélie",AC,000,05-02-2026,"Rue Jules Destrée 294, 7390 Quaregnon",Rue Jules Destrée 294,7390,Quaregnon,86940,Activiteiten van verpleegkundigen en verloskundigen,aureliebog@gmail.com,0493451671,,BAET
+1034.170.646,"De Lepeleere, Jonathan",AC,000,05-02-2026,"Kalkstraat 18, 8570 Anzegem",Kalkstraat 18,8570,Anzegem,71121,"Activiteiten van ingenieurs en aanverwante technische adviseurs, exclusief landmeters-experts",,,,BAET
+1034.182.920,"Lagilwa-Mwanatabwe, Felix",AC,000,05-02-2026,"Rue Mathieu-Laensbergh 50 1, 4000 Liège",Rue Mathieu-Laensbergh 50 1,4000,Liège,8122011,"Gevelreiniging door middel van zandstralen, met behulp van stoom, enz",lagilwamwanatabwefelix@yahoo.fr,+32465884021,,BAET
+1034.198.756,"Açar, Baran",AC,000,05-02-2026,"Avenue Octave Pétry 46, 4801 Verviers",Avenue Octave Pétry 46,4801,Verviers,58210,Uitgeven van computerspellen,acarbaran15@gmail.com,,,BAET
+1034.209.446,"Rucquoy, Théo",AC,000,05-02-2026,"Rue de Gourgues(WIE) 73, 7608 Péruwelz",Rue de Gourgues(WIE) 73,7608,Péruwelz,18120,Overige activiteiten op het gebied van drukwerk,theo.rucquoy@gmail.com,+32470404691,,BAET
+1034.215.483,"Renson, Fanny",AC,000,05-02-2026,"Rue Pepin 17, 5000 Namur",Rue Pepin 17,5000,Namur,71113,Activiteiten van stedebouwkundige en tuin- en landschapsarchitecten,fannyrenson699@gmail.com,,,BAET
+0556.881.255,"Van den Brande, Ludovicus",AC,000,04-02-2026,"Broekelei 44, 3140 Keerbergen",Broekelei 44,3140,Keerbergen,81100,Diverse ondersteunende activiteiten ten behoeve van voorzieningen,,,,BAET
+0679.677.713,"Van den Abeele, Lynn",AC,000,04-02-2026,"Hazewind 4, 8647 Lo-Reninge",Hazewind 4,8647,Lo-Reninge,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+0741.726.633,"Lecomte, Dylan",AC,000,04-02-2026,"Moense Beekstraat(M) 23, 8552 Zwevegem",Moense Beekstraat(M) 23,8552,Zwevegem,47910,Bemiddelingsactiviteiten in verband met de niet-gespecialiseerde detailhandel,,,,BAET
+0811.323.539,"Degroote, Lorenzo",AC,000,04-02-2026,"Willem Tellstraat 22 1, 8370 Blankenberge",Willem Tellstraat 22 1,8370,Blankenberge,47712,Detailhandel in herenbovenkleding,,,,BAET
+1033.894.195,"Popieul, Sharon",AC,000,04-02-2026,"Duinkerkestraat 118, 8630 Veurne",Duinkerkestraat 118,8630,Veurne,9622003,Manicure en pedicure,,,,BAET
+1033.897.759,"Ghislain, Matteo",AC,000,04-02-2026,"Rue du Moria 54, 6032 Charleroi",Rue du Moria 54,6032,Charleroi,69109,Overige rechtskundige dienstverlening,matteo.ghislain@outlook.be,+32471945271,,BAET
+1033.929.235,"François, Eva",AC,000,04-02-2026,"Place de Quevaucamps (Que) 72, 7972 Beloeil",Place de Quevaucamps (Que) 72,7972,Beloeil,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1033.941.905,"Janssens, Michelle",AC,000,04-02-2026,"De Hassels 22, 2400 Mol",De Hassels 22,2400,Mol,73110,Activiteiten van reclamebureaus,,,,BAET
+1033.966.451,"Mǎrginean, Raul",AC,000,04-02-2026,"Rue Albert Lemaitre(CO) 237 0/1, 6180 Courcelles",Rue Albert Lemaitre(CO) 237 0/1,6180,Courcelles,25110,Vervaardiging van metalen constructiewerken en delen daarvan,,,,BAET
+1033.987.138,"Meuris, Christophe",AC,000,04-02-2026,"Isschotweg(ITE) 120, 2222 Heist-op-den-Berg",Isschotweg(ITE) 120,2222,Heist-op-den-Berg,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+1033.988.623,"Erkan, Reyhan",AC,000,04-02-2026,"Schansstraat 113, 3550 Heusden-Zolder",Schansstraat 113,3550,Heusden-Zolder,47519,Detailhandel in overig textiel,,,,BAET
+1033.996.343,"Döngel, Haktan",AC,000,04-02-2026,"Kouterstraat 270, 9070 Destelbergen",Kouterstraat 270,9070,Destelbergen,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1033.997.333,"El Maski, Ayoub",AC,000,04-02-2026,"Gouden Akker 18, 8520 Kuurne",Gouden Akker 18,8520,Kuurne,73110,Activiteiten van reclamebureaus,,,,BAET
+1033.997.531,"De Pauw, Brian",AC,000,04-02-2026,"Pachting 5A, 9310 Aalst",Pachting 5A,9310,Aalst,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1033.999.214,"Dirkx, Wesly",AC,000,04-02-2026,"Hellingstraat 14, 3620 Lanaken",Hellingstraat 14,3620,Lanaken,43341,Schilderen van gebouwen,,,,BAET
+1034.000.006,"Jeganathan, Manoharan",AC,000,04-02-2026,"Pauwelslei 68, 2930 Brasschaat",Pauwelslei 68,2930,Brasschaat,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",,,,BAET
+1034.002.875,"Janssen, Niels",AC,000,04-02-2026,"Kleine Pintstraat 6, 2320 Hoogstraten",Kleine Pintstraat 6,2320,Hoogstraten,4312001,"Grondverzet : graven, ophogen, egaliseren en nivelleren van bouwterreinen, graven van sleuven en geulen, verwijderen van rotsen, grondverzet met behulp van explosieven",,,,BAET
+1034.003.667,"Güven, Elif",AC,000,04-02-2026,"Kopeikstraat 7 12, 3600 Genk",Kopeikstraat 7 12,3600,Genk,69109,Overige rechtskundige dienstverlening,,,,BAET
+1034.064.243,"Laroussi Touzani, Sanae",AC,000,04-02-2026,"Nieuwe Steenweg 253 201, 8420 De Haan",Nieuwe Steenweg 253 201,8420,De Haan,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.092.056,"Dierks, Dave",AC,000,04-02-2026,"Rue de l'Ancienne Douane 10, 4851 Plombières",Rue de l'Ancienne Douane 10,4851,Plombières,43990,"Overige gespecialiseerde bouwactiviteiten, neg",d.dierks.zakelijk@hotmail.com,+4915170358687,,BAET
+1034.137.685,"Coman, Grigore",AC,000,04-02-2026,"Lobbensestraat(Z) 20, 3271 Scherpenheuvel-Zichem",Lobbensestraat(Z) 20,3271,Scherpenheuvel-Zichem,41002,Algemene bouw van kantoorgebouwen,coman.adrian.g@gmail.com,,,BAET
+1034.139.467,"Vergnon, Mathéo",AC,000,04-02-2026,"Rue du Bois-Henry, Beuzet 10, 5030 Gembloux","Rue du Bois-Henry, Beuzet 10",5030,Gembloux,47789,Overige detailhandel in nieuwe artikelen neg,,,,BAET
+1034.143.922,"Senciuc, Aurel",AC,000,04-02-2026,"Meerplein 9, 1070 Anderlecht",Meerplein 9,1070,Anderlecht,4324003,"Overige installaties (inclusief accessoires), neg",,,,BAET
+1034.195.291,"Dabîca, Corneliu",AC,000,04-02-2026,"Terwilgenstraat(WSP) 40, 3150 Haacht",Terwilgenstraat(WSP) 40,3150,Haacht,41003,Algemene bouw van andere niet-residentiële gebouwen,,,,BAET
+0748.239.291,"De Pauw, Gunther",AC,000,03-02-2026,"Dreef 2, 1703 Dilbeek",Dreef 2,1703,Dilbeek,43341,Schilderen van gebouwen,,,,BAET
+0757.394.608,"Wathelet, Stéphanie",AC,000,03-02-2026,"Rue Moreau 20 C, 4650 Herve",Rue Moreau 20 C,4650,Herve,47750,Detailhandel in cosmetica en toiletartikelen,,,,BAET
+0769.567.217,"Belle, Karim",AC,000,03-02-2026,"Rue de Moulins, Haut-le-Wastia 24 A, 5537 Anhée","Rue de Moulins, Haut-le-Wastia 24 A",5537,Anhée,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",,,,BAET
+0818.841.534,"Oyaert, Tine",AC,000,03-02-2026,"Zwart-Paardstraat 2, 8630 Veurne",Zwart-Paardstraat 2,8630,Veurne,01410,Fokken en houden van melkvee,,,,BAET
+1004.044.921,"Güzle, Mehmet",AC,000,03-02-2026,"Wijnheuvelenstraat 112 ET03, 1030 Schaarbeek",Wijnheuvelenstraat 112 ET03,1030,Schaarbeek,2511001,Vervaardiging van metalen constructiewerken of gebinten voor de bouw,,,,BAET
+1029.549.189,"Khamis, Talal",AC,000,03-02-2026,"Wolffaertshoflaan 50, 2630 Aartselaar",Wolffaertshoflaan 50,2630,Aartselaar,86210,Activiteiten van huisartspraktijken,,,,BAET
+1033.549.450,"Groesz, Debby",AC,000,03-02-2026,"Streepen 46, 2500 Lier",Streepen 46,2500,Lier,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.889.346,"Fagnant, Bénédicte",AC,000,03-02-2026,"Rue Fraikin 13, 4900 Spa",Rue Fraikin 13,4900,Spa,56400,Bemiddelingsactiviteiten in verband met eet- en drinkgelegenheden,,,,BAET
+1033.896.373,"Noël, Bastien",AC,000,03-02-2026,"Rue des Grands Champs 119, 4420 Saint-Nicolas",Rue des Grands Champs 119,4420,Saint-Nicolas,86920,Patiëntenvervoer per ambulance,,,,BAET
+1033.906.073,"Tabet, Marwa",AC,000,03-02-2026,"Rue du Ceriseau 4, 7090 Braine-le-Comte",Rue du Ceriseau 4,7090,Braine-le-Comte,85510,Sport- en recreatieonderwijs,,,,BAET
+1033.910.726,"De Boos, Yves",AC,000,03-02-2026,"Route de Lessines(ISI) 314, 7822 Ath",Route de Lessines(ISI) 314,7822,Ath,62100,Ontwerpen van computerprogramma’s,,+32 478 33 83 45,,BAET
+1033.914.981,"Haupens, Jack",AC,000,03-02-2026,"Rue Basse Couture(P) 104, 7861 Lessines",Rue Basse Couture(P) 104,7861,Lessines,7111301,Uitvoeren van studies en verlenen van advies ivm stedebouwkundige planning en landschapsarchitectuur,,,,BAET
+1033.920.624,"Zouaïdia, Assia",AC,000,03-02-2026,"Birminghamstraat 8, 1080 Sint-Jans-Molenbeek",Birminghamstraat 8,1080,Sint-Jans-Molenbeek,74302,Activiteiten van tolken,,,,BAET
+1033.929.136,"Wéry, Victoriane",AC,000,03-02-2026,"Grand-Rue 26, 6200 Châtelet",Grand-Rue 26,6200,Châtelet,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1033.930.027,"Van Leemputten, Vincent",AC,000,03-02-2026,"Lange Kruisweg 49, 2110 Wijnegem",Lange Kruisweg 49,2110,Wijnegem,49330,Diensten voor personenvervoer op aanvraag per voertuig met chauffeur,,,,BAET
+1033.932.403,"Ghigny, Antoine",AC,000,03-02-2026,"Chaussée de Braine-le-Comte 70, 1400 Nivelles",Chaussée de Braine-le-Comte 70,1400,Nivelles,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1033.934.480,"Petruniak, Maksym",AC,000,03-02-2026,"Korte Dijkstraat 20 301, 2060 Antwerpen",Korte Dijkstraat 20 301,2060,Antwerpen,41002,Algemene bouw van kantoorgebouwen,,,,BAET
+1033.935.173,"Dizungidi Kiankusa, Grâce-Divine",AC,000,03-02-2026,"Rue du Cimetière 8, 4420 Saint-Nicolas",Rue du Cimetière 8,4420,Saint-Nicolas,59113,"Productie van video en film, muv bioscoop- en televisiefilms",gdizungidi@gmail.com,+32465910151,,BAET
+1033.935.668,"Sahin, Bin",AC,000,03-02-2026,"Ruysdaelstraat 2, 1070 Anderlecht",Ruysdaelstraat 2,1070,Anderlecht,52210,Diensten in verband met vervoer te land,,,,BAET
+1033.940.816,"De Hondt, Amber",AC,000,03-02-2026,"Waterstraat 45 C000, 3980 Tessenderlo-Ham",Waterstraat 45 C000,3980,Tessenderlo-Ham,62900,Overige diensten op het gebied van informatietechnologie en computer,amber.de.hondt1@gmail.com,+32491899690,,BAET
+1033.942.004,"Maes, Anne-Katrien",AC,000,03-02-2026,"Driehoeksstraat 21 b, 3530 Houthalen-Helchteren",Driehoeksstraat 21 b,3530,Houthalen-Helchteren,74120,Grafisch ontwerp en visuele communicatie,,,,BAET
+1033.961.107,"Barbery, Yann",AC,000,03-02-2026,"Rue des 4 Carrés, Dion-V. 4, 1325 Chaumont-Gistoux","Rue des 4 Carrés, Dion-V. 4",1325,Chaumont-Gistoux,68322,Schatten en evalueren van onroerend goed voor een vast bedrag of op contractbasis,,,,BAET
+1033.983.277,"Defresne, Ameline",AC,000,03-02-2026,"Rue Les Bruyères, Biesme 22, 5640 Mettet","Rue Les Bruyères, Biesme 22",5640,Mettet,85510,Sport- en recreatieonderwijs,ameline.def@icloud.com,,,BAET
+1033.985.356,"Mocanu, Maria-Alexandra",AC,000,03-02-2026,"Chaussée de Waterloo(SS) 152, 5002 Namur",Chaussée de Waterloo(SS) 152,5002,Namur,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,mariamcn16@outlook.be,+32489376166,,BAET
+1034.040.784,"Zola Bafuka Etimbela, Kethy",AC,000,03-02-2026,"Rue Sylvain Guyaux(L.L) 95, 7100 La Louvière",Rue Sylvain Guyaux(L.L) 95,7100,La Louvière,9622003,Manicure en pedicure,,,,BAET
+1034.131.648,"Damm, Rikki",AC,000,03-02-2026,"Gruitroderstraat 47, 3960 Bree",Gruitroderstraat 47,3960,Bree,4311001,Slopen van gebouwen en andere bouwwerken,,,,BAET
+1034.132.044,"Orsolini, Joyce",AC,000,03-02-2026,"Rue Roosevelt(LUT) 82, 6238 Pont-à-Celles",Rue Roosevelt(LUT) 82,6238,Pont-à-Celles,85520,Cultureel onderwijs,joyceorsolini@gmail.com,+32495569617,,BAET
+1034.132.935,"Beaupain, Luc",AC,000,03-02-2026,"Honvelez 5, 6671 Gouvy",Honvelez 5,6671,Gouvy,81300,Landschapsverzorging,,,,BAET
+1034.139.071,"Delussu, Antonino",AC,000,03-02-2026,"Rue de Velaine(TAM) 230, 5060 Sambreville",Rue de Velaine(TAM) 230,5060,Sambreville,47527,Detailhandel in sanitaire artikelen en sanitair installatiemateriaal,delussuantonino@gmail.com,+32497425152,,BAET
+1034.142.734,"Claus, Jochen",AC,000,03-02-2026,"Speurtstraat 14, 9340 Lede",Speurtstraat 14,9340,Lede,4335002,"Overige werkzaamheden in verband met de afwerking van gebouwen, neg",,,,BAET
+1034.183.514,"Cǎtǎnoiu, Constantin",AC,000,03-02-2026,"Ropsy Chaudronstraat 25 A201, 1070 Anderlecht",Ropsy Chaudronstraat 25 A201,1070,Anderlecht,43990,"Overige gespecialiseerde bouwactiviteiten, neg",,,,BAET
+1034.188.561,"Michaux, Sabrina",AC,000,03-02-2026,"Rue du Herdal 15, 5070 Fosses-la-Ville",Rue du Herdal 15,5070,Fosses-la-Ville,93299,"Overige recreatie- en ontspanningsactiviteiten, neg",sabina.michmal@laposte.net,+32476246081,,BAET
+1034.199.152,"Deprez, Thomas",AC,000,03-02-2026,"Henri Duchâtelstraat 158, 7700 Mouscron",Henri Duchâtelstraat 158,7700,Mouscron,23321,Vervaardiging van bakstenen,,,,BAET
+1034.204.991,"Lambert, Joan",AC,000,03-02-2026,"Rue de Pilzen 75, 4020 Liège",Rue de Pilzen 75,4020,Liège,43333,Plaatsen van behang en vloerbedekking en wandbekleding van andere materialen,,,,BAET
+1034.209.842,"Biernaux, Bryan",AC,000,03-02-2026,"Chemin du Paradis 1, 1495 Villers-la-Ville",Chemin du Paradis 1,1495,Villers-la-Ville,43410,Dakwerkzaamheden,biernauxbryan@outlook.be,+32460973369,,BAET
+0693.547.822,"Heneffe, Stéphane",AC,000,02-02-2026,"Fond Del'Mé(Mél.) 6, 1370 Jodoigne",Fond Del'Mé(Mél.) 6,1370,Jodoigne,95316,Wassen en poetsen van motorvoertuigen,heneffe.stephane@hotmail.com,+32476560184,,BAET
+0700.783.131,"Abbas, Amjad",AC,000,02-02-2026,"Statiestraat 22 101, 2018 Antwerpen",Statiestraat 22 101,2018,Antwerpen,5320001,"Verzamelen, vervoeren en afleveren van brieven, pakketpost en pakjes door andere bedrijven dan de nationale posterijen Er kan gebruik worden gemaakt van diverse takken van vervoer",,,,BAET
+0708.842.049,"Van Belle, Piet",AC,000,02-02-2026,"Mothstraat 4, 3012 Leuven",Mothstraat 4,3012,Leuven,7020001,"Verlenen van adviezen en hulp aan het bedrijfsleven en de overheid op het gebied van planning, organisatie, efficiëntie en toezicht, het verschaffen van informatie aan de bedrijfsleiding, enz.",,,,BAET
+0739.589.861,"D'herde, Maja",AC,000,02-02-2026,"Ankerstraat(Ide) 7, 9506 Geraardsbergen",Ankerstraat(Ide) 7,9506,Geraardsbergen,95290,"Reparatie en onderhoud van consumentenartikelen, neg",,,,BAET
+0775.755.718,"Sneessens, Héléna",AC,000,02-02-2026,"Montforêt 6, 4190 Ferrières",Montforêt 6,4190,Ferrières,3299004,Vervaardiging van kaarsen,sneessens.h@gmail.com,+32472339281,,BAET
+0776.982.569,"Golinveau, Kathy",AC,000,02-02-2026,"rue de la Fontaine-Ennet 1, 6880 Bertrix",rue de la Fontaine-Ennet 1,6880,Bertrix,9699901,"Grafologen, astrologen, helderzienden, wichelaars en dergelijke",golinveaukathy@gmail.com,0499897277,,BAET
+0785.524.212,"Naassens, Laura",AC,000,02-02-2026,"Rue de Bruxelles 223 3, 1472 Genappe",Rue de Bruxelles 223 3,1472,Genappe,68322,Schatten en evalueren van onroerend goed voor een vast bedrag of op contractbasis,,,,BAET
+0807.696.432,"Kökten, Cihangir",AC,000,02-02-2026,"Plezantstraat 295 2, 9100 Sint-Niklaas",Plezantstraat 295 2,9100,Sint-Niklaas,4334201,Schilderen van metalen constructies,,,,BAET
+0847.516.318,"Pontes Torres, Gilberto",AC,000,02-02-2026,"Staatsbaan 276, 3460 Bekkevoort",Staatsbaan 276,3460,Bekkevoort,6220002,Activiteiten van systeemintegrators,,,,BAET
+1028.036.583,"Truong, Vu-Anh-Tu",AC,000,02-02-2026,"Koning Albertlaan 11 RDC1, 1082 Sint-Agatha-Berchem",Koning Albertlaan 11 RDC1,1082,Sint-Agatha-Berchem,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1033.132.152,"Waem, Fleur",AC,000,02-02-2026,"Van Daelstraat 49, 2140 Antwerpen",Van Daelstraat 49,2140,Antwerpen,8699501,Activiteiten van diëtisten,,,,BAET
+1033.457.202,"Reinberger, Marie",AC,000,02-02-2026,"Oranjestraat 23 A24, 2060 Antwerpen",Oranjestraat 23 A24,2060,Antwerpen,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1033.468.286,"Sluys, Bram",AC,000,02-02-2026,"Hofstraat 83, 3070 Kortenberg",Hofstraat 83,3070,Kortenberg,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1033.482.540,"Mataj, Adrian",AC,000,02-02-2026,"Louis van Beethovenstraat 25, 1070 Anderlecht",Louis van Beethovenstraat 25,1070,Anderlecht,68321,Activiteiten van syndici van onroerend goed,adrian-mataj@hotmail.com,+32489933973,,BAET
+1033.628.436,"Kökten, Mohamed",AC,000,02-02-2026,"Zandstraat(SP) 168, 9170 Sint-Gillis-Waas",Zandstraat(SP) 168,9170,Sint-Gillis-Waas,43342,Schilderen van civieltechnische werken,,,,BAET
+1033.677.926,"Bibina-Mackaya, Pauline",AC,000,02-02-2026,"Nederwijk 213, 9400 Ninove",Nederwijk 213,9400,Ninove,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.710.489,"Toorenvliet, Merlijn",AC,000,02-02-2026,"Aannemersstraat 186 B, 9040 Gent",Aannemersstraat 186 B,9040,Gent,96210,Kappers- en barbiersactiviteiten,,,,BAET
+1033.750.279,"Laddasiri, Sommai",AC,000,02-02-2026,"Keistraat 41C, 1820 Steenokkerzeel",Keistraat 41C,1820,Steenokkerzeel,9623002,"Diensten in verband met het lichamelijk welzijn, zoals verleend in inrichtingen voor thalassotherapie, kuuroorden, Turkse baden, sauna's, stoombaden, massagesalons, enz",,,,BAET
+1033.776.708,"Gourlet, Jesse",AC,000,02-02-2026,"Driekerkenstraat(Bis) 70 22, 8501 Kortrijk",Driekerkenstraat(Bis) 70 22,8501,Kortrijk,95220,Reparatie en onderhoud van huishoudapparaten en van werktuigen voor gebruik in huis en tuin,,,,BAET
+1033.807.984,"Sypels, Mélissa",AC,000,02-02-2026,"Kraaibornstraat 4, 3700 Tongeren-Borgloon",Kraaibornstraat 4,3700,Tongeren-Borgloon,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",,,,BAET
+1033.815.112,"Sever, Tanju",AC,000,02-02-2026,"Wuytslei 17 101, 2170 Antwerpen",Wuytslei 17 101,2170,Antwerpen,53200,Overige posterijen en koeriers,,,,BAET
+1033.816.595,"Van Stichel, Jonas",AC,000,02-02-2026,"Jozef Van Bogaertstraat (STG) 46, 9200 Dendermonde",Jozef Van Bogaertstraat (STG) 46,9200,Dendermonde,53200,Overige posterijen en koeriers,,,,BAET
+1033.824.812,"Piens, Robin",AC,000,02-02-2026,"Blinde-Rodenbachstraat 73, 8800 Roeselare",Blinde-Rodenbachstraat 73,8800,Roeselare,95316,Wassen en poetsen van motorvoertuigen,,,,BAET
+1033.828.968,"Bouazzaoui, Abdelkrim",AC,000,02-02-2026,"Pley 15, 3798 Voeren",Pley 15,3798,Voeren,56112,"Activiteiten van eetgelegenheden met beperkte bediening, muv mobiele eetgelegenheden",,,,BAET
+1033.831.443,"Bouzarif, Zaharah",AC,000,02-02-2026,"Lenteleven(Heu) 93, 8501 Kortrijk",Lenteleven(Heu) 93,8501,Kortrijk,47789,Overige detailhandel in nieuwe artikelen neg,,,,BAET
+1033.832.334,"Bernard, Maureen",AC,000,02-02-2026,"Chaussée Freddy Terwagne(Herm) 12, 4480 Engis",Chaussée Freddy Terwagne(Herm) 12,4480,Engis,47920,Bemiddelingsactiviteiten voor de gespecialiseerde detailhandel,maureenbernard.fam1@gmail.com,+32470113527,,BAET
+1033.841.242,"van der Horst, Mark",AC,000,02-02-2026,"Milcampslaan 87, 1030 Schaarbeek",Milcampslaan 87,1030,Schaarbeek,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1033.849.655,"NOWOSAD, SAMIR",AC,000,02-02-2026,"Groot-Bijgaardenstraat 14, 1082 Sint-Agatha-Berchem",Groot-Bijgaardenstraat 14,1082,Sint-Agatha-Berchem,3312003,Onderhouds- en herstellingswerken van mechanische aard voor rekening van derden,,,,BAET
+1033.850.447,"D'hoe, Laure",AC,000,02-02-2026,"Kaai 3, 9320 Aalst",Kaai 3,9320,Aalst,77210,Verhuur en lease van sport- en recreatieartikelen,,,,BAET
+1033.853.714,"El Ouadi, Abdelhak",AC,000,02-02-2026,"Geerdegem-Schonenberg 173, 2800 Mechelen",Geerdegem-Schonenberg 173,2800,Mechelen,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1033.862.325,"Hegyi, Norbert",AC,000,02-02-2026,"Brugstraat 67, 2260 Westerlo",Brugstraat 67,2260,Westerlo,9699301,Wassen en toiletteren van huisdieren,,,,BAET
+1033.864.404,"Dominique, Manon",AC,000,02-02-2026,"Chaussée d'Arlon 91A 4, 6600 Bastogne",Chaussée d'Arlon 91A 4,6600,Bastogne,90120,Creatie van beeldende kunsten,manon.dominique@hotmail.be,+32479360184,,BAET
+1033.868.758,"Vangronsveld, Finn",AC,000,02-02-2026,"Middenakkers 26, 2470 Retie",Middenakkers 26,2470,Retie,59203,Uitgeverijen van muziekopnamen,,,,BAET
+1033.871.728,"Shahidzadeh Asadi, Nooshin",AC,000,02-02-2026,"Kipdorp 33 42, 2000 Antwerpen",Kipdorp 33 42,2000,Antwerpen,74120,Grafisch ontwerp en visuele communicatie,nooshin.shahidzadeh@gmail.com,+32465078803,,BAET
+1033.900.531,"Maigret, Julie",AC,000,02-02-2026,"Kerkweg van Tenbroek 25, 1652 Beersel",Kerkweg van Tenbroek 25,1652,Beersel,78100,Arbeidsbemiddeling,,,,BAET
+1033.901.818,"Degryse, Romy",AC,000,02-02-2026,"Makeveldstraat 69, 8820 Torhout",Makeveldstraat 69,8820,Torhout,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+1033.917.159,"El Khaloufi, Salah-Eddine",AC,000,02-02-2026,"Mayerlei 191 2, 2640 Mortsel",Mayerlei 191 2,2640,Mortsel,4779302,"Kleinhandel in overige tweedehandsgoederen zoals meubels, afbraakmateriaal,",,,,BAET
+1033.921.020,"Hanot, Artuur",AC,000,02-02-2026,"Waversesteenweg(OPV) 82, 3360 Bierbeek",Waversesteenweg(OPV) 82,3360,Bierbeek,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1033.937.054,"Van Noten, Lars",AC,000,02-02-2026,"Kerkstraatje 27, 3220 Holsbeek",Kerkstraatje 27,3220,Holsbeek,58290,Uitgeven van overige software,,,,BAET
+1033.962.392,"Katsongo-M'Bossa, Edouardo",AC,000,02-02-2026,"Rue Petit Pige 38, 6000 Charleroi",Rue Petit Pige 38,6000,Charleroi,52100,Opslag,,,,BAET
+1034.066.025,"Dechevre, Maëlys",AC,000,02-02-2026,"Route de Mons 163, 6560 Erquelinnes",Route de Mons 163,6560,Erquelinnes,74201,"Activiteiten van fotografen, met uitzondering van persfotografen",,,,BAET
+1034.128.579,"Jochmans, Laëtitia",AC,000,02-02-2026,"Rue Joseph Wauters(FAR) 139, 6240 Farciennes",Rue Joseph Wauters(FAR) 139,6240,Farciennes,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",laetitiajochmans51@gmail.com,,,BAET
+1034.129.767,"Lasfar, Halima",AC,000,02-02-2026,"Rue Emile Jeanne 21, 4420 Saint-Nicolas",Rue Emile Jeanne 21,4420,Saint-Nicolas,88999,"Andere vormen van maatschappelijke dienstverlening zonder huisvesting, neg",,,,BAET
+1034.149.959,"Busuioc, Dorina",AC,000,02-02-2026,"Sterstraat 89, 1180 Ukkel",Sterstraat 89,1180,Ukkel,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.152.434,"Coulibaly, Tiemoko",AC,000,02-02-2026,"Dikke-Beuklaan 20 41, 1090 Jette",Dikke-Beuklaan 20 41,1090,Jette,43221,Sanitaire werkzaamheden,coulibalykc@gmail.com,,,BAET
+1034.155.206,"Fiorenza, Leandro",AC,000,02-02-2026,"Rue de Nivelles(FLM) 7, 6141 Fontaine-l'Evêque",Rue de Nivelles(FLM) 7,6141,Fontaine-l'Evêque,95313,Reparatie en montage van specifieke auto-onderdelen,,,,BAET
+1034.158.867,"Legroux, Nico",AC,000,02-02-2026,"Opwijksestraat 170 C, 9280 Lebbeke",Opwijksestraat 170 C,9280,Lebbeke,41001,Algemene bouw van residentiële gebouwen,,,,BAET
+1034.165.005,"Christiaens, Lyne",AC,000,02-02-2026,"Rue des Iles, Lacuisine 15, 6821 Florenville","Rue des Iles, Lacuisine 15",6821,Florenville,32123,Vervaardiging van sieraden,lylyne2000@gmail.com,+32471042069,,BAET
+1034.190.244,"Kengele Badita, Emmanuel",AC,000,02-02-2026,"Gaucheretstraat 4 99, 1030 Schaarbeek",Gaucheretstraat 4 99,1030,Schaarbeek,88101,"Activiteiten van bejaardenzorg aan huis, muv (thuis)verpleging",,,,BAET
+1034.202.320,"Vinzhovskyi, Vitalii",AC,000,02-02-2026,"Luikstraat 53, 1190 Vorst",Luikstraat 53,1190,Vorst,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.214.691,"Othmani, Souhaib",AC,000,02-02-2026,"Clara Clairbertdreef 13 6, 1070 Anderlecht",Clara Clairbertdreef 13 6,1070,Anderlecht,62900,Overige diensten op het gebied van informatietechnologie en computer,,,,BAET
+1034.220.631,"Sempoux, Fabienne",AC,000,02-02-2026,"Chaussée Bara 275, 1410 Waterloo",Chaussée Bara 275,1410,Waterloo,46220,Groothandel in bloemen en planten,,,,BAET
+1034.227.262,"Scoglietti, Charlotte",AC,000,02-02-2026,"Lenneke Marelaan 12, 1932 Zaventem",Lenneke Marelaan 12,1932,Zaventem,86931,Activiteiten op het gebied van psychologie,charlotte.scoglietti@oulook.be,,,BAET
+1034.229.440,"Zhao, Nuoya",AC,000,02-02-2026,"Belliardstraat 165 b 16, 1040 Etterbeek",Belliardstraat 165 b 16,1040,Etterbeek,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+0530.907.724,"Ollevier, Wim",AC,000,01-02-2026,"Kleine Bruanestraat 20 A000, 8800 Roeselare",Kleine Bruanestraat 20 A000,8800,Roeselare,46389,"Groothandel in andere voedingsmiddelen, neg",,,,BAET
+0563.271.674,"Amezouj, Ridouan",AC,000,01-02-2026,"Brusselstraat 219 1, 1702 Dilbeek",Brusselstraat 219 1,1702,Dilbeek,9531301,Reparatie van auto's : reparatie van de mechanische onderdelen en van de elektrische installatie,,,,BAET
+0606.489.629,"Vedovato, Claudio",AC,000,01-02-2026,"Egide Winteroystraat 57, 1082 Sint-Agatha-Berchem",Egide Winteroystraat 57,1082,Sint-Agatha-Berchem,71111,Activiteiten van bouwarchitecten,,,,BAET
+0682.688.968,"Jonckheere, Lieselot",AC,000,01-02-2026,,,,,,,,,,
+0702.931.284,"Devlamynck, Thijs",AC,000,01-02-2026,"Waregemstraat 32, 9870 Zulte",Waregemstraat 32,9870,Zulte,77399,Verhuur en lease van andere machines en werktuigen en andere materiële goederen,,,,BAET
+0724.924.649,"Lambillotte, Cathy",AC,000,01-02-2026,"Rue de la Gare-d'Oret, Hanz. 9, 5620 Florennes","Rue de la Gare-d'Oret, Hanz. 9",5620,Florennes,47715,Detailhandel in kledingaccessoires,cathylambillotte@hotmail.be,+32496946862,,BAET
+0741.473.047,"Vanholme, Glenda",AC,000,01-02-2026,"Huisgaverstraat 40, 9750 Kruisem",Huisgaverstraat 40,9750,Kruisem,7990101,"Reisbegeleiders en gidsen, toeristische informatiediensten en dergelijke",,,,BAET
+0741.751.773,"Robberechts, Olivier",AC,000,01-02-2026,"Aarlenstraat 104, 1040 Brussel",Aarlenstraat 104,1040,Brussel,56301,Cafés en bars,olivier.berko@gmail.com,+32474242857,,BAET
+0816.431.083,"Robert, Romain",AC,000,01-02-2026,"Nieuwland 188, 1000 Brussel",Nieuwland 188,1000,Brussel,85599,Overige vormen van onderwijs,,,,BAET
+0881.227.083,"Lutel, Sébastien",AC,000,01-02-2026,"Rue d'Oignies(PL) 19, 6250 Aiseau-Presles",Rue d'Oignies(PL) 19,6250,Aiseau-Presles,68110,Handel in eigen onroerend goed,,,,BAET
+1008.940.649,"Alpha, Pious",AC,000,01-02-2026,"Italiëlei 100 802, 2000 Antwerpen",Italiëlei 100 802,2000,Antwerpen,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1032.719.804,"Janssens, Christine",AC,000,01-02-2026,"Hazelarenlaan 64 13, 3500 Hasselt",Hazelarenlaan 64 13,3500,Hasselt,47750,Detailhandel in cosmetica en toiletartikelen,,,,BAET
+1033.227.865,"Nzeba Ilunga, Miriel",AC,000,01-02-2026,"Avenue du Camp(JB) 44 11, 5100 Namur",Avenue du Camp(JB) 44 11,5100,Namur,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+1033.307.247,"Brogneaux, Lucie",AC,000,01-02-2026,,,,,,,,,,
+1033.333.674,"Fourneau, Emile",AC,000,01-02-2026,"Veldloopstraat 11 11, 8790 Waregem",Veldloopstraat 11 11,8790,Waregem,85510,Sport- en recreatieonderwijs,,,,BAET
+1033.372.870,"Renard, Morgan",AC,000,01-02-2026,"Rue Thier du Tilleul 4, 4800 Verviers",Rue Thier du Tilleul 4,4800,Verviers,32990,"Overige industrie, neg",,,,BAET
+1033.378.117,"Wolfs, Silke",AC,000,01-02-2026,"Lange Nieuwstraat(KIE) 39, 9130 Beveren-Kruibeke-Zwijndrecht",Lange Nieuwstraat(KIE) 39,9130,Beveren-Kruibeke-Zwijndrecht,71119,"Overige activiteiten op het gebied van architectuur, neg",,,,BAET
+1033.404.346,"Garcia Romero, Julien",AC,000,01-02-2026,"Rue Emile Vandervelde(VIN) 22, 4520 Wanze",Rue Emile Vandervelde(VIN) 22,4520,Wanze,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1033.435.822,"Ebalumenta, Stanley",AC,000,01-02-2026,"Twaalfde-Liniestraat 27, 8520 Kuurne",Twaalfde-Liniestraat 27,8520,Kuurne,49330,Diensten voor personenvervoer op aanvraag per voertuig met chauffeur,,,,BAET
+1033.500.257,"Yazidi, Najet",AC,000,01-02-2026,,,,,,,,,,
+1033.584.587,"Moustarhat, Hicham",AC,000,01-02-2026,"Albert Giraudlaan 20 ET01, 1030 Schaarbeek",Albert Giraudlaan 20 ET01,1030,Schaarbeek,4634901,Groothandel in alcoholische en andere dranken,,,,BAET
+1033.595.376,"de Robiano, Balthazar",AC,000,01-02-2026,"de Broquevillelaan 107 7, 1200 Sint-Lambrechts-Woluwe",de Broquevillelaan 107 7,1200,Sint-Lambrechts-Woluwe,90111,Literaire creatie,,,,BAET
+1033.638.928,"Dembska, Eliza",AC,000,01-02-2026,"Moorsledestraat 168, 1020 Brussel",Moorsledestraat 168,1020,Brussel,90391,Promotie en organisatie van scheppende en uitvoerende kunstevenementen,,,,BAET
+1033.645.856,"Stordeur, Jimmy",AC,000,01-02-2026,"Rue Charles Heuze(AUV) 65 10, 5060 Sambreville",Rue Charles Heuze(AUV) 65 10,5060,Sambreville,43211,Algemene elektrotechnische installatiewerken,jimmy.stordeur@gmail.com,+32471796841,,BAET
+1033.660.902,"De Spiegeleer, Glenn",AC,000,01-02-2026,"Heirweg(Ide) 65, 9506 Geraardsbergen",Heirweg(Ide) 65,9506,Geraardsbergen,43211,Algemene elektrotechnische installatiewerken,,,,BAET
+1033.677.827,"Palmeri, Samuele",AC,000,01-02-2026,"Zevenbunderslaan 352 3, 1190 Vorst",Zevenbunderslaan 352 3,1190,Vorst,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1033.680.302,"Peeters, Maryse",AC,000,01-02-2026,"Steenovenstraat(STE) 1, 9190 Stekene",Steenovenstraat(STE) 1,9190,Stekene,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1033.732.562,"De Raeve, Eros",AC,000,01-02-2026,"Twaalfbunderstraat 19, 9660 Brakel",Twaalfbunderstraat 19,9660,Brakel,68310,Bemiddeling in verband met exploitatie van en handel in onroerend goed,,,,BAET
+1033.741.965,"Blanckaert, Gwendoline",AC,000,01-02-2026,"Rue de la Croix 29, 5334 Assesse",Rue de la Croix 29,5334,Assesse,96999,Overige persoonlijke diensten,,,,BAET
+1033.744.638,"Godefroid, Killian",AC,000,01-02-2026,"Rue Saint-Jacques 160, 5500 Dinant",Rue Saint-Jacques 160,5500,Dinant,4221902,Aanleg van waterdistributienetten en rioleringen,kikifaittout@gmail.com,+32492241913,,BAET
+1033.769.580,"Musa, Afrim",AC,000,01-02-2026,"Fochelstraat 84, 9280 Lebbeke",Fochelstraat 84,9280,Lebbeke,43332,Plaatsen van vloerbedekking en wandbekleding van hout,,,,BAET
+1033.783.933,"Jugnot, Isabelle",AC,000,01-02-2026,"Les Batis, Blanchoreille 2, 6880 Bertrix","Les Batis, Blanchoreille 2",6880,Bertrix,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1033.803.531,"Mommens, Adela",AC,000,01-02-2026,"Eikenlaan 37 B, 3090 Overijse",Eikenlaan 37 B,3090,Overijse,9622002,Huidverzorging en epileren,,,,BAET
+1033.810.756,"Paun, Constantin-Marius",AC,000,01-02-2026,,,,,,,,,,
+1033.865.095,"Bindraban, Setish",AC,000,01-02-2026,"Olga Lefeberplein 1 4, 2050 Antwerpen",Olga Lefeberplein 1 4,2050,Antwerpen,6920111,Verlenen van advies ivm boekhouding en organisatie van boekhoudingsdiensten voor rekening van derden,,,,BAET
+1033.877.765,"Vanherck, Evelien",AC,000,01-02-2026,"Vianenstraat 107, 2300 Turnhout",Vianenstraat 107,2300,Turnhout,49410,Goederenvervoer over de weg,,,,BAET
+1033.882.616,"Ballegeer, Aäron",AC,000,01-02-2026,"Meulendam 6, 8750 Wingene",Meulendam 6,8750,Wingene,95316,Wassen en poetsen van motorvoertuigen,,,,BAET
+1033.887.168,"Husquet, Patricia",AC,000,01-02-2026,"Rue des Récollets 9 B  3, 6600 Bastogne",Rue des Récollets 9 B  3,6600,Bastogne,47525,Detailhandel in ijzerwaren en gereedschappen,,,,BAET
+1033.888.059,"Willemijntje, Jantje",AC,000,01-02-2026,,,,,,,,,,
+1033.918.050,"Santana De Cordova Lima, Evelin",AC,000,01-02-2026,"Rue du Brutal, Meux 7/1, 5081 La Bruyère","Rue du Brutal, Meux 7/1",5081,La Bruyère,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1033.918.248,"Verfaillie, Quinn",AC,000,01-02-2026,"Nachtegaallaan 6, 8900 Ieper",Nachtegaallaan 6,8900,Ieper,95316,Wassen en poetsen van motorvoertuigen,,,,BAET
+1033.925.275,"Gruea, Alexandru",AC,000,01-02-2026,"Linnéstraat 88, 1210 Sint-Joost-ten-Node",Linnéstraat 88,1210,Sint-Joost-ten-Node,4324001,Installatie van stores en zonneschermen,,,,BAET
+1033.941.311,"Stifani, Doria",AC,000,01-02-2026,"Place Franco-Belge 10 1, 6200 Châtelet",Place Franco-Belge 10 1,6200,Châtelet,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.944.774,"Capgras, Mélodie",AC,000,01-02-2026,"Dries 77, 1170 Watermaal-Bosvoorde",Dries 77,1170,Watermaal-Bosvoorde,47252,"Detailhandel in dranken, algemeen assortiment",,,,BAET
+1033.962.095,"Maillard, Daniel",AC,000,01-02-2026,"Chaussée de Namur 422, 5030 Gembloux",Chaussée de Namur 422,5030,Gembloux,85510,Sport- en recreatieonderwijs,danieldisco374@gmail.com,+32475685879,,BAET
+1033.970.708,"Dantine de Thier, Tchoutcho",AC,000,01-02-2026,"Chaussée de Tongres(AMA) 201, 4540 Amay",Chaussée de Tongres(AMA) 201,4540,Amay,74120,Grafisch ontwerp en visuele communicatie,dantinedethier.tchoutcho@gmail.com,+32490629689,,BAET
+1033.984.168,"Macsimov, Alexandra",AC,000,01-02-2026,"Tulpenplein 13 16, 1070 Anderlecht",Tulpenplein 13 16,1070,Anderlecht,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1033.992.383,"Dubois, Aurore",AC,000,01-02-2026,"Rue Chèvrefeuille 22, 6001 Charleroi",Rue Chèvrefeuille 22,6001,Charleroi,82100,Administratieve en ondersteunende activiteiten ten behoeve van kantoren,,,,BAET
+1033.993.670,"Güzel, Fatma",AC,000,01-02-2026,"Kwalestraat 118 1, 9320 Aalst",Kwalestraat 118 1,9320,Aalst,86940,Activiteiten van verpleegkundigen en verloskundigen,,,,BAET
+1034.019.604,"Elst, Paul",AC,000,01-02-2026,,,,,,,,,,
+1034.023.562,"VAN OS, KENNETH",AC,000,01-02-2026,,,,,,,,,,
+1034.023.958,"DE JONG, FENNE",AC,000,01-02-2026,,,,,,,,,,
+1034.030.589,"De Smet, Kurt",AC,000,01-02-2026,"Cotthem 16, 9520 Sint-Lievens-Houtem",Cotthem 16,9520,Sint-Lievens-Houtem,43320,Schrijnwerk,,,,BAET
+1034.055.236,"Erdoğan, Onur",AC,000,01-02-2026,"Kwadeweg 147, 9940 Evergem",Kwadeweg 147,9940,Evergem,81210,Algemene reiniging van gebouwen,,,,BAET
+1034.076.319,"Philippe, Christine",AC,000,01-02-2026,"Rue du Molinay 59, 4100 Seraing",Rue du Molinay 59,4100,Seraing,77400,"Lease van intellectuele eigendom en vergelijkbare producten, met uitzondering van werken onder auteursrecht",,,,BAET
+1034.090.967,"Cosma, Florin",AC,000,01-02-2026,"P. Van Obberghenstraat 60 3, 1140 Evere",P. Van Obberghenstraat 60 3,1140,Evere,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.112.941,"Oualkaid, Soumaya",AC,000,01-02-2026,"Goolderheideweg 1, 3950 Bocholt",Goolderheideweg 1,3950,Bocholt,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1034.125.710,"Verloigne, Brenda",AC,000,01-02-2026,"Noordmolenlaan 3, 8432 Middelkerke",Noordmolenlaan 3,8432,Middelkerke,74111,"Ontwerpen van textielpatronen, kleding, juwelen, meubels en decoratieartikelen",,,,BAET
+1034.129.371,"Louis, Quentin",AC,000,01-02-2026,"Route du Condroz 102 32, 4100 Seraing",Route du Condroz 102 32,4100,Seraing,69109,Overige rechtskundige dienstverlening,,+32493643753,,BAET
+1034.131.846,"Maftei, Anishoara",AC,000,01-02-2026,"Frans Vantorrestraat 38, 8301 Knokke-Heist",Frans Vantorrestraat 38,8301,Knokke-Heist,43120,Bouwrijp maken van terreinen,,,,BAET
+1034.139.962,"Geeraerts, Willy",AC,000,01-02-2026,,,,,,,,,,
+1034.140.061,"Depiereux, Sophie",AC,000,01-02-2026,"Route de Cortil-Wodon,Leuze 97, 5310 Eghezée","Route de Cortil-Wodon,Leuze 97",5310,Eghezée,85510,Sport- en recreatieonderwijs,,,,BAET
+1034.140.952,"Vanlee, Rony",AC,000,01-02-2026,,,,,,,,,,
+1034.141.348,"MILER, Ciprian",AC,000,01-02-2026,"Koning Albert plein 12, 1600 Sint-Pieters-Leeuw",Koning Albert plein 12,1600,Sint-Pieters-Leeuw,43230,Installatie van isolatie,,,,BAET
+1034.141.744,"Meirte, Wesley",AC,000,01-02-2026,,,,,,,,,,
+1034.142.140,"Devoldere, Ellen",AC,000,01-02-2026,,,,,,,,,,
+1034.144.516,"Hakim, Mano",AC,000,01-02-2026,"Boetendaelstraat 78, 1180 Ukkel",Boetendaelstraat 78,1180,Ukkel,90112,Compositie van muziek,,,,BAET
+1034.149.266,"Buyse, Senne",AC,000,01-02-2026,"André Schotteplein 8 14, 9620 Zottegem",André Schotteplein 8 14,9620,Zottegem,93199,"Overige sportactiviteiten, neg",,,,BAET
+1034.154.612,"Aliu, Flamur",AC,000,01-02-2026,"Rue Warnant 9, 4500 Huy",Rue Warnant 9,4500,Huy,43230,Installatie van isolatie,lld-facades@hotmail.com,+32466106001,,BAET
+1034.159.065,"Galle, Marlo",AC,000,01-02-2026,"Beukenhofstraat 136 C, 8570 Anzegem",Beukenhofstraat 136 C,8570,Anzegem,81300,Landschapsverzorging,,,,BAET
+1034.182.722,"Verstraete, Thimo",AC,000,01-02-2026,,,,,,,,,,
+1034.183.118,"Forêt, Viktoria",AC,000,01-02-2026,"Rue Biez du Moulin 65, 4102 Seraing",Rue Biez du Moulin 65,4102,Seraing,69201,Activiteiten van (gecertificeerde) (fiscaal) accountants,,,,BAET
+1034.185.987,"Callebaut, Gunther",AC,000,01-02-2026,"Grootgodshuisstraat 29, 1000 Brussel",Grootgodshuisstraat 29,1000,Brussel,85599,Overige vormen van onderwijs,,,,BAET
+1034.194.501,"Çiçek, Mehmet",AC,000,01-02-2026,,,,,,,,,,
+1034.196.974,"Ferretti, Flavia",AC,000,01-02-2026,"Rue Marchand(S-B) 14, 7110 La Louvière",Rue Marchand(S-B) 14,7110,La Louvière,86940,Activiteiten van verpleegkundigen en verloskundigen,flavia.ferretti06@gmail.com,+32497386729,,BAET
+1034.201.924,"Lupu, Vladimir",AC,000,01-02-2026,"Rue Brun 11 3, 5300 Andenne",Rue Brun 11 3,5300,Andenne,43341,Schilderen van gebouwen,,,,BAET
+1034.210.931,"Farhan, Helen",AC,000,01-02-2026,,,,,,,,,,
+1034.212.416,"Caerels, Peter",AC,000,01-02-2026,"Schoolstraat 32 2, 2970 Schilde",Schoolstraat 32 2,2970,Schilde,4332001,"Montage van buiten- en binnenschrijnwerk van hout of van kunststof : deuren, vensters, kozijnen, trappen, muurkasten, inbouwkeukens, winkelinrichtingen, enz",,,,BAET
+1034.212.812,"Funered, August",AC,000,01-02-2026,"Leysstraat 34, 1000 Brussel",Leysstraat 34,1000,Brussel,15120,"Vervaardiging van koffers, tassen, zadel- en tuigmakerswerk van ongeacht welk materiaal",afunered@gmail.com,,,BAET
+1034.221.225,"Zahaf, Sonia",AC,000,01-02-2026,"Floréal 127, 9600 Ronse",Floréal 127,9600,Ronse,56112,"Activiteiten van eetgelegenheden met beperkte bediening, muv mobiele eetgelegenheden",zahaf-sonia@hotmail.fr,+32489613247,,BAET
+1034.221.918,"Simoulin, Julian",AC,000,01-02-2026,"Rue de Mons(EVL) 104, 7120 Estinnes",Rue de Mons(EVL) 104,7120,Estinnes,77399,Verhuur en lease van andere machines en werktuigen en andere materiële goederen,juliansimoulin@hotmail.com,,,BAET
+1034.223.995,"Kharina, Iryna",AC,000,01-02-2026,"Grand-Place 1 1, 6747 Saint-Léger (Lux.)",Grand-Place 1 1,6747,Saint-Léger (Lux.),85599,Overige vormen van onderwijs,,,,BAET
+1034.228.153,"Allison, Thomas",AC,000,01-02-2026,"Audenhovenlaan 37 A, 3190 Boortmeerbeek",Audenhovenlaan 37 A,3190,Boortmeerbeek,43213,Installatie van duurzame elektrische installaties,allisonthomas233@gmail.com,+32485727932,,BAET
+1033.739.787,"Reffers Maza, Noam",AC,000,31-01-2026,"Avenue des Musiciens 23, 1348 Ottignies-Louvain-la-Neuve",Avenue des Musiciens 23,1348,Ottignies-Louvain-la-Neuve,81220,Overige reiniging van gebouwen; industriële reiniging,noam.reffersmazajob@gmail.com,+32472275839,,BAET
+1033.756.120,"Baute, Ian-Chains",AC,000,31-01-2026,"Dappersbroekelken 48, 9991 Maldegem",Dappersbroekelken 48,9991,Maldegem,62900,Overige diensten op het gebied van informatietechnologie en computer,,,,BAET
+1034.203.805,"Nemeth, Attila",AC,000,31-01-2026,"Capouilletstraat 57, 1060 Sint-Gillis (bij-Brussel)",Capouilletstraat 57,1060,Sint-Gillis (bij-Brussel),81230,Andere reinigingsactiviteiten,,,,BAET
+0798.768.571,"Dimitrova, Yana",AC,000,30-01-2026,"Jubelfeestlaan 37, 1080 Sint-Jans-Molenbeek",Jubelfeestlaan 37,1080,Sint-Jans-Molenbeek,85520,Cultureel onderwijs,,,,BAET
+1033.611.907,"Van De Poel, Rune",AC,000,30-01-2026,"Filip Bourletstraat 16, 2900 Schoten",Filip Bourletstraat 16,2900,Schoten,47690,"Detailhandel in cultuur- en recreatieartikelen, neg",,,,BAET
+1033.630.317,"Storms, Roeland",AC,000,30-01-2026,"Isabellastraat 70 2, 1703 Dilbeek",Isabellastraat 70 2,1703,Dilbeek,47252,"Detailhandel in dranken, algemeen assortiment",,,,BAET
+1033.757.605,"Samadi Kinfaui, Fatiha",AC,000,30-01-2026,"De Biesestraat 9, 9600 Ronse",De Biesestraat 9,9600,Ronse,47750,Detailhandel in cosmetica en toiletartikelen,,,,BAET
+1033.789.673,"Van Wonterghem, Kyle",AC,000,30-01-2026,"Rue des Matelots 131, 7800 Ath",Rue des Matelots 131,7800,Ath,4312001,"Grondverzet : graven, ophogen, egaliseren en nivelleren van bouwterreinen, graven van sleuven en geulen, verwijderen van rotsen, grondverzet met behulp van explosieven",,,,BAET
+1033.798.779,"Ipakala Bilwanday, Herman",AC,000,30-01-2026,"Laddersstraat 14 1, 1000 Brussel",Laddersstraat 14 1,1000,Brussel,81210,Algemene reiniging van gebouwen,,,,BAET
+1033.834.116,"Mahboub, Youssef",AC,000,30-01-2026,,,,,,,,,,
+1033.850.942,"Carp, Daniel",AC,000,30-01-2026,"Aaishove 47, 8301 Knokke-Heist",Aaishove 47,8301,Knokke-Heist,43910,Metselwerk,,,,BAET
+1034.085.821,"Akatoff, Kawtar",AC,000,30-01-2026,"Rue de l'Entraide(M) 67, 7110 La Louvière",Rue de l'Entraide(M) 67,7110,La Louvière,47120,Overige niet-gespecialiseerde detailhandel,,,,BAET
+1034.184.504,"Van Cauteren, Jent",AC,000,30-01-2026,"Grote Baan 183 3, 9250 Waasmunster",Grote Baan 183 3,9250,Waasmunster,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",,,,BAET
+0660.774.193,"Vanhoucke, Famke",AC,000,29-01-2026,"Toekomstlaan(Odk) 6, 8670 Koksijde",Toekomstlaan(Odk) 6,8670,Koksijde,86961,Niet-conventionele therapeutische diensten,famkevanhoucke@hotmail.com,+32493197854,,BAET
+0702.770.641,"Brilman, Saskia-Ilse",AC,000,29-01-2026,"Lamstraat 29, 9100 Sint-Niklaas",Lamstraat 29,9100,Sint-Niklaas,47400,Detailhandel in ICT-apparatuur,,,,BAET
+0798.929.315,"Gargiulo, Salvatore",AC,000,29-01-2026,"Meidoornlaan 9 1, 2940 Stabroek",Meidoornlaan 9 1,2940,Stabroek,47920,Bemiddelingsactiviteiten voor de gespecialiseerde detailhandel,,,,BAET
+0834.286.607,"Moeykens, Sandra",AC,000,29-01-2026,"Steenweg 181, 9890 Gavere",Steenweg 181,9890,Gavere,85599,Overige vormen van onderwijs,,,,BAET
+1033.458.190,"Vergote, Milan",AC,000,29-01-2026,"Keiemdorpstraat(BK) 38, 8600 Diksmuide",Keiemdorpstraat(BK) 38,8600,Diksmuide,43331,Plaatsen van vloer- en wandtegels,,,,BAET
+1033.677.134,"Dautova, Mubarak",AC,000,29-01-2026,"Kruiningenstraat 93, 2900 Schoten",Kruiningenstraat 93,2900,Schoten,74120,Grafisch ontwerp en visuele communicatie,,,,BAET
+1033.715.538,"Pauwels, Gert",AC,000,29-01-2026,"Korenlaan (C) 14, 2920 Kalmthout",Korenlaan (C) 14,2920,Kalmthout,82400,"Bemiddelingsactiviteiten in verband met zakelijke dienstverlening, neg",,,,BAET
+1033.727.416,"Martens, Victoria",AC,000,29-01-2026,"Rue de la Haminde 26, 4030 Liège",Rue de la Haminde 26,4030,Liège,86999,"Overige activiteiten op het gebied van menselijke gezondheidszorg, neg",,,,BAET
+1033.731.176,"Porras Barrera, Wilther",AC,000,29-01-2026,"Blijde Inkomststraat 69, 1830 Machelen (Brab.)",Blijde Inkomststraat 69,1830,Machelen (Brab.),43341,Schilderen van gebouwen,,,,BAET
+1034.211.624,"Wathy, Jordan",AC,000,29-01-2026,"Rue de l'Amérique,Pin 57 A, 6810 Chiny","Rue de l'Amérique,Pin 57 A",6810,Chiny,41001,Algemene bouw van residentiële gebouwen,jwathy22@gmail.com,+32470712604,,BAET
+1033.567.365,"Dillen, Demi",AC,000,28-01-2026,"Ristenstraat 71, 2270 Herenthout",Ristenstraat 71,2270,Herenthout,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1033.619.429,"Van Havenbergh, Tim",AC,000,28-01-2026,"Dennenlaan 56, 2540 Hove",Dennenlaan 56,2540,Hove,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1033.633.087,"van Campen, Vincent",AC,000,28-01-2026,"Gustave Latinislaan 31, 1030 Schaarbeek",Gustave Latinislaan 31,1030,Schaarbeek,63100,"Computerinfrastructuur, gegevensverwerking, hosting en aanverwante activiteiten",,,,BAET
+1033.663.177,"Dechef, Laurent",AC,000,28-01-2026,"Rue Cyrille Bauwens 50, 1390 Grez-Doiceau",Rue Cyrille Bauwens 50,1390,Grez-Doiceau,47640,Detailhandel in spellen en speelgoed,,,,BAET
+0563.966.908,"Colman, Tom",AC,000,27-01-2026,,,,,,,,,,
+1033.583.894,"Bondo Kalenga, Betty",AC,000,27-01-2026,"Weeldestraat 57 1-1, 2381 Ravels",Weeldestraat 57 1-1,2381,Ravels,88101,"Activiteiten van bejaardenzorg aan huis, muv (thuis)verpleging",,,,BAET
+1033.648.232,"Charlier, Augustin",AC,000,27-01-2026,"Rue du Village, Blaimont 17, 5542 Hastière","Rue du Village, Blaimont 17",5542,Hastière,81300,Landschapsverzorging,augustin_charlier@hotmail.com,+32474076016,,BAET
+1034.184.801,"PETROIANU, DANIEL",AC,000,27-01-2026,"Houba de Strooperlaan 94 3, 1020 Brussel",Houba de Strooperlaan 94 3,1020,Brussel,4324004,Algemene bouwinstallatie,,,,BAET
+1034.209.941,"Sammarone, Filomena",AC,000,27-01-2026,"P.I. Taymansstraat 45, 3090 Overijse",P.I. Taymansstraat 45,3090,Overijse,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+0534.410.810,"Leerens, Ludivine",AC,000,26-01-2026,"Rue de la Procession(M.E) 1A, 7822 Ath",Rue de la Procession(M.E) 1A,7822,Ath,4755902,Gespecialiseerde detailhandel in geschenken mbt de woninginrichting,,,,BAET
+1033.156.007,"Lenz, Nicolas",AC,000,26-01-2026,"Groenstraat 5, 2860 Sint-Katelijne-Waver",Groenstraat 5,2860,Sint-Katelijne-Waver,82990,"Overige zakelijke dienstverlening, neg",marketing-nicolas.lenz@hotmail.com,+32474560877,,BAET
+1033.332.189,"Nolf, Sophie",AC,000,26-01-2026,"Chaussée de Bruxelles(FLG) 651, 6210 Les Bons Villers",Chaussée de Bruxelles(FLG) 651,6210,Les Bons Villers,86931,Activiteiten op het gebied van psychologie,nolfsophie@gmail.com,+32495134444,,BAET
+1033.421.964,"Leonchykov, Oleksandr",AC,000,26-01-2026,"Hooilaart 10, 9255 Buggenhout",Hooilaart 10,9255,Buggenhout,81210,Algemene reiniging van gebouwen,,,,BAET
+1033.477.986,"Slobodian, Sergii",AC,000,26-01-2026,"Ruggeveldlaan 727 101, 2100 Antwerpen",Ruggeveldlaan 727 101,2100,Antwerpen,43331,Plaatsen van vloer- en wandtegels,,,,BAET
+1033.486.005,"Lannoo, Jutter",AC,000,26-01-2026,"Jakob Van Caeneghemstraat 6, 9000 Gent",Jakob Van Caeneghemstraat 6,9000,Gent,71111,Activiteiten van bouwarchitecten,,,,BAET
+1033.541.334,"Vanheyst, Lennert",AC,000,26-01-2026,"Trompetstraat 13, 3582 Beringen",Trompetstraat 13,3582,Beringen,80090,"Beveiligingsactiviteiten, neg",,,,BAET
+1033.554.202,"Langella, Amandine",AC,000,26-01-2026,"Welgelegenstraat 9, 1000 Brussel",Welgelegenstraat 9,1000,Brussel,71111,Activiteiten van bouwarchitecten,,,,BAET
+1033.592.606,"Gheorghe, Ionuţ",AC,000,26-01-2026,"Krekelstraat 27, 8800 Roeselare",Krekelstraat 27,8800,Roeselare,41001,Algemene bouw van residentiële gebouwen,,,,BAET
+1033.862.820,"Piette, Geoffrey",AC,000,26-01-2026,"Rue de Damré 48, 4140 Sprimont",Rue de Damré 48,4140,Sprimont,25530,Verspanend bewerken van metalen,,,,BAET
+1034.183.712,"Doru, Andrei",AC,000,26-01-2026,"Zijdeweverijstraat 13, 1190 Vorst",Zijdeweverijstraat 13,1190,Vorst,43350,Overige werkzaamheden in verband met de afwerking van gebouwen,,,,BAET
+1034.214.592,"De Lathouwer, Arnold",AC,000,26-01-2026,"Wijnstokstraat 1 10, 1050 Elsene",Wijnstokstraat 1 10,1050,Elsene,82990,"Overige zakelijke dienstverlening, neg",thauwersgroup@gmail.com,+32487078414,,BAET
+0763.431.471,"Serré, Marcel",AC,000,25-01-2026,"Emile Vanderveldestraat 57, 3290 Diest",Emile Vanderveldestraat 57,3290,Diest,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+0878.609.964,"Vellande, Charles",AC,000,24-01-2026,"Rue de Ciney 110, 5350 Ohey",Rue de Ciney 110,5350,Ohey,4312001,"Grondverzet : graven, ophogen, egaliseren en nivelleren van bouwterreinen, graven van sleuven en geulen, verwijderen van rotsen, grondverzet met behulp van explosieven",vellandecharles83@hotmail.com,0493/13.43.16,,BAET
+1033.492.933,"Belhouari, Lina",AC,000,24-01-2026,"Schoolstraat 19, 1080 Sint-Jans-Molenbeek",Schoolstraat 19,1080,Sint-Jans-Molenbeek,96999,Overige persoonlijke diensten,,,,BAET
+1033.493.428,"Velghe, Emile",AC,000,24-01-2026,"Eedstraat 14, 9052 Gent",Eedstraat 14,9052,Gent,90201,Beoefening van uitvoerende kunsten door zelfstandig werkende artiesten,,,,BAET
+0689.826.089,"Nijns, Carlo",AC,000,23-01-2026,"Isabellaplein 2 3, 3270 Scherpenheuvel-Zichem",Isabellaplein 2 3,3270,Scherpenheuvel-Zichem,74999,"Overige activiteiten van vrije beroepen en andere wetenschappelijke en technische activiteiten, neg",,,,BAET
+1033.463.833,"Lukacs, Zoltan",AC,000,23-01-2026,"Mgr. Miertsstraat 49 2, 2460 Kasterlee",Mgr. Miertsstraat 49 2,2460,Kasterlee,81210,Algemene reiniging van gebouwen,,,,BAET
+1033.465.714,"Brooks, Aleksandra",AC,000,23-01-2026,"Rozengaard 4 11, 1970 Wezembeek-Oppem",Rozengaard 4 11,1970,Wezembeek-Oppem,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1033.471.553,"Robin, Mélanie",AC,000,23-01-2026,"Rue Pichelin, Tong. 73, 5140 Sombreffe","Rue Pichelin, Tong. 73",5140,Sombreffe,90130,Andere vormen van creatie van kunst,,,,BAET
+1034.134.915,"El Moukaddem, Soumia",AC,000,23-01-2026,"Herentalsebaan 55 101, 2100 Antwerpen",Herentalsebaan 55 101,2100,Antwerpen,96999,Overige persoonlijke diensten,,,,BAET
+1034.174.210,"Blondiau, Julien",AC,000,23-01-2026,"Rue des Trieux(Rog) 44, 5651 Walcourt",Rue des Trieux(Rog) 44,5651,Walcourt,73300,Activiteiten van adviesbureaus op het gebied van public relations en communicatie,julienblondiau81@gmail.com,+32494142491,,BAET
+1034.217.364,"Hermans, Andrée",AC,000,23-01-2026,"Monte-Carlolaan 38, 1190 Vorst",Monte-Carlolaan 38,1190,Vorst,16281,Vervaardiging van andere artikelen van hout,,,,BAET
+1033.380.194,"Van Reeth, Andy",AC,000,22-01-2026,"Niemandshoek 5, 2270 Herenthout",Niemandshoek 5,2270,Herenthout,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1033.434.436,"Brichard, Mathias",AC,000,22-01-2026,"Rue d'Eghezée, Forv. 4 2, 5380 Fernelmont","Rue d'Eghezée, Forv. 4 2",5380,Fernelmont,81300,Landschapsverzorging,mathiasbri0210@gmail.com,0471304928,,BAET
+1034.158.174,"Chkhikvadze, Ivane",AC,000,22-01-2026,"K.M.-Hendrikalaan 9 6, 1190 Vorst",K.M.-Hendrikalaan 9 6,1190,Vorst,70200,Activiteiten van adviesbureaus op het gebied van bedrijfsvoering en overig managementadvies,,,,BAET
+1034.235.576,"Keller, Christelle",AC,000,22-01-2026,"Av. de la Faculté-d'Agronomie 57, 5030 Gembloux",Av. de la Faculté-d'Agronomie 57,5030,Gembloux,47716,"Detailhandel in dames-, heren-, baby- en kinderboven- en onderkleding en kledingaccessoires (algemeen assortiment)",,,,BAET
+1033.299.428,"Gillion, Martin",AC,000,21-01-2026,"Rue Léon Save 14, 7000 Mons",Rue Léon Save 14,7000,Mons,62900,Overige diensten op het gebied van informatietechnologie en computer,,,,BAET
+1033.331.793,"Bernaert, Patricia",AC,000,21-01-2026,"Ruddervoordsestraat 44, 8210 Zedelgem",Ruddervoordsestraat 44,8210,Zedelgem,56301,Cafés en bars,,,,BAET
+1033.331.991,"Bauwens, Johnny",AC,000,21-01-2026,,,,,,,,,,
+1033.342.384,"Berisha, Denis",AC,000,21-01-2026,"Veldegemsestraat 126 A000, 8210 Zedelgem",Veldegemsestraat 126 A000,8210,Zedelgem,96210,Kappers- en barbiersactiviteiten,,,,BAET
+1033.479.372,"Sferrazza, Lisa",AC,000,21-01-2026,"Chaussée Brunehaut(GIV) 3, 7041 Quévy",Chaussée Brunehaut(GIV) 3,7041,Quévy,7990101,"Reisbegeleiders en gidsen, toeristische informatiediensten en dergelijke",sferrazza.l@gmail.com,+32473207943,,BAET
+1034.116.802,"Tóth-Bagi, Enikő",AC,000,20-01-2026,"Bredenakkerstraat 120, 9070 Destelbergen",Bredenakkerstraat 120,9070,Destelbergen,85599,Overige vormen van onderwijs,,,,BAET
+0736.634.430,,AC,000,19-01-2026,,,,,,,,,,
+0779.157.943,"De Brabanter, Sabrina",AC,000,19-01-2026,"Lakensestraat 68, 1853 Grimbergen",Lakensestraat 68,1853,Grimbergen,56112,"Activiteiten van eetgelegenheden met beperkte bediening, muv mobiele eetgelegenheden",,,,BAET
+1033.202.725,"Volkaert, Nils",AC,000,19-01-2026,"Grotekapellelaan 20, 9340 Lede",Grotekapellelaan 20,9340,Lede,4755901,"Detailhandel in artikelen van hout, kurk of vlechtwerk",info@sponn.be,,www.sponn.be,BAET
+1033.227.271,"Noël, Simon",AC,000,19-01-2026,"Rue de la Place, Rhisnes 2, 5080 La Bruyère","Rue de la Place, Rhisnes 2",5080,La Bruyère,4100105,Optrekken van de ruwbouw van gebouwen,,,,BAET
+1033.237.070,"Saânaoui, Khalid",AC,000,19-01-2026,"Graatakker 155 1, 2300 Turnhout",Graatakker 155 1,2300,Turnhout,7312001,Verkopen van tijd en ruimte voor publiciteit in de diverse media (advertentie-acquisitie),,,,BAET
+1033.797.591,"Hontsariuk, Pavlo",AC,000,19-01-2026,"Gentsesteenweg (DEN) 22, 9200 Dendermonde",Gentsesteenweg (DEN) 22,9200,Dendermonde,43230,Installatie van isolatie,,,,BAET
+1034.094.432,"Pirson, Pascal",AC,000,19-01-2026,"Rue Renkin 54 1, 4800 Verviers",Rue Renkin 54 1,4800,Verviers,47791,Detailhandel in antiquiteiten,,,,BAET
+1034.204.496,"Tsartsafloudakis, Laura",AC,000,18-01-2026,"Berg van Sint-Job 34, 1180 Ukkel",Berg van Sint-Job 34,1180,Ukkel,9311006,"Organisatie en uitvoering van sportevenementen : voetbal, wielrennen, bowling, zwemmen, golf, boksen, worstelen, en andere vechtsporten, bodybuilding, wintersporten, enz",laura_tsar@hotmail.com,,,BAET
+1005.585.835,"Scudellari, Silvio",AC,000,17-01-2026,"Louis Mercierlaan(E) 24, 3630 Maasmechelen",Louis Mercierlaan(E) 24,3630,Maasmechelen,62900,Overige diensten op het gebied van informatietechnologie en computer,,,,BAET
+1033.102.854,"Bouwens, Alida",AC,000,16-01-2026,"Esdoornstraat 45, 2490 Balen",Esdoornstraat 45,2490,Balen,90391,Promotie en organisatie van scheppende en uitvoerende kunstevenementen,,,,BAET
+1033.188.768,"Decroos, Bart-Jan",AC,000,16-01-2026,"Ter Platen 25 B000, 9000 Gent",Ter Platen 25 B000,9000,Gent,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1032.976.754,"Hořejší, Tobias",AC,000,15-01-2026,"Vossenlaan 19, 3080 Tervuren",Vossenlaan 19,3080,Tervuren,73110,Activiteiten van reclamebureaus,toby.horejsi@gmail.com,+32478061723,,BAET
+1033.048.812,"Vanloocke, Sam",AC,000,15-01-2026,"Olmenlaan(Kor) 56, 8500 Kortrijk",Olmenlaan(Kor) 56,8500,Kortrijk,62100,Ontwerpen van computerprogramma’s,,,,BAET
+1033.082.860,"Parkhomenko, Oksana",AC,000,15-01-2026,"Antwerpsesteenweg 540 302, 9040 Gent",Antwerpsesteenweg 540 302,9040,Gent,96220,Schoonheidsverzorging en andere schoonheidsbehandelingen,,,,BAET
+1033.163.331,"Sauviller, Yorick",AC,000,15-01-2026,"Hofstraat 32 2, 9150 Beveren-Kruibeke-Zwijndrecht",Hofstraat 32 2,9150,Beveren-Kruibeke-Zwijndrecht,4324004,Algemene bouwinstallatie,,,,BAET
+1034.099.974,"De Witte, Rigès",AC,000,15-01-2026,"Spreeuwengoed (W.) 16, 9790 Wortegem-Petegem",Spreeuwengoed (W.) 16,9790,Wortegem-Petegem,62200,Activiteiten op het gebied van computerconsultancy en beheer van computerfaciliteiten,,,,BAET
+1034.140.457,"MOCANU, LAURENTIU",AC,000,15-01-2026,"Rue de Colard Trouillet 4, 4100 Seraing",Rue de Colard Trouillet 4,4100,Seraing,82990,"Overige zakelijke dienstverlening, neg",,,,BAET
+1034.142.536,"Mangar, Radouane",AC,000,15-01-2026,"d'Huartstraat 28 2G, 1190 Vorst",d'Huartstraat 28 2G,1190,Vorst,43230,Installatie van isolatie,,,,BAET
+1034.167.478,"Bonte, Natacha",AC,000,15-01-2026,"Rue du Broux 13 A, 4680 Oupeye",Rue du Broux 13 A,4680,Oupeye,79110,Activiteiten van reisbureaus,,,,BAET
+1032.972.497,"Lescot, Melvin",AC,000,14-01-2026,"Louis Hapstraat 173, 1040 Etterbeek",Louis Hapstraat 173,1040,Etterbeek,25110,Vervaardiging van metalen constructiewerken en delen daarvan,lescot.concept@gmail.com,+32477792269,,BAET
+1034.213.802,"Atindehou, Liamidi",AC,000,14-01-2026,"Rue Pierre-Joseph Lecomte 78, 6020 Charleroi",Rue Pierre-Joseph Lecomte 78,6020,Charleroi,43212,Elektrotechnische installatiewerken van nijverheidsinrichtingen,,,,BAET
+1034.219.245,"Bojar, Radoslaw",AC,000,14-01-2026,"Fabriekstraat 18, 1601 Sint-Pieters-Leeuw",Fabriekstraat 18,1601,Sint-Pieters-Leeuw,43333,Plaatsen van behang en vloerbedekking en wandbekleding van andere materialen,,,,BAET
+0679.805.494,"Macaluso, Paola",AC,000,13-01-2026,,,,,,,,,,
+0729.236.694,"Gilis, Daniel",AC,000,13-01-2026,"Hasseltsesteenweg 522, 3700 Tongeren-Borgloon",Hasseltsesteenweg 522,3700,Tongeren-Borgloon,33110,Reparatie en onderhoud van producten van metaal,,,,BAET
+1034.190.640,"Asadi, Ervin",AC,000,13-01-2026,"Rue de Herve 482, 4030 Liège",Rue de Herve 482,4030,Liège,47279,"Overige detailhandel in voedingsmiddelen, neg",boulangerienemat@gmail.com,+32472193504,,BAET
