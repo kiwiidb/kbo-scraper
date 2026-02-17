@@ -30,6 +30,7 @@ func Export(webhookURL string, enterprises []kboparser.Enterprise) (int, error) 
 			"Status":             ent.Status,
 			"JuridicalSituation": ent.JuridicalSituation,
 			"StartDate":          startDate,
+			"FoundingDate":       ent.FoundingDate,
 			"FullAddress":        ent.FullAddress,
 			"Street":             ent.Street,
 			"Zipcode":            ent.Zipcode,

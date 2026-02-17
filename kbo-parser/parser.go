@@ -20,6 +20,7 @@ type Enterprise struct {
 	TypeOfEnterprise   string
 	StartDate          string
 	StartDateParsed    time.Time
+	FoundingDate       string
 	FullAddress        string
 	Street             string
 	Zipcode            string
@@ -239,6 +240,7 @@ func loadEstablishments(dataDir string, enterprises map[string]*Enterprise) (map
 		// Keep only first establishment per enterprise
 		if _, exists := entToEst[entNum]; !exists {
 			entToEst[entNum] = col(row, cols, "EstablishmentNumber")
+			enterprises[entNum].FoundingDate = col(row, cols, "StartDate")
 		}
 	}
 	return entToEst, nil
